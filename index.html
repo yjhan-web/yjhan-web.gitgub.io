@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ✏️ 수정 1: OOO를 교수님 성함으로 바꾸세요 -->
+<title>OOO 교수 | 명지대학교 아동학과</title>
+<meta name="description" content="명지대학교 아동학과 OOO 교수 홈페이지. 아동가족심리치료 전공 놀이치료 트랙.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0a0a0a; --primary-active:#1f1f1f; --body:#3a3a3a; --muted:#6a6a6a; --hairline:#e5e5e5;
+  --canvas:#fffaf0; --surface-soft:#faf5e8; --surface-card:#f5f0e0;
+  --pink:#ff4d8b; --teal:#1a3a3a; --lavender:#b8a4ed; --peach:#ffb084; --ochre:#e8b94a; --mint:#a4d4c5; --coral:#ff6b5a;
+  --font:"Inter","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--canvas);color:var(--body);font-family:var(--font);font-size:16px;line-height:1.65}
+h1,h2,h3{color:var(--ink);font-family:var(--font);font-weight:500;margin:0}
+h1{font-size:72px;line-height:1.05;letter-spacing:-2.5px}
+h2{font-size:40px;line-height:1.15;letter-spacing:-1px;margin-bottom:12px}
+h3{font-size:24px;line-height:1.3;letter-spacing:-.3px;font-weight:600}
+p{margin:0 0 14px}
+a{color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+section{padding:96px 0 0}
+.sub{max-width:40em;margin-bottom:40px}
+
+/* 상단 메뉴 */
+.nav{position:sticky;top:0;z-index:10;background:var(--canvas);height:64px;border-bottom:1px solid var(--hairline)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-weight:600;font-size:17px;text-decoration:none;letter-spacing:-.3px}
+.menu{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.menu a{font-size:14px;font-weight:500;text-decoration:none}
+.menu a:hover{text-decoration:underline}
+.burger{display:none;background:none;border:1px solid var(--hairline);border-radius:12px;width:44px;height:44px;font-size:20px;cursor:pointer;color:var(--ink)}
+
+/* 버튼 */
+.btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 20px;border-radius:12px;font:600 14px/1 var(--font);text-decoration:none;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-primary:hover{background:var(--primary-active)}
+.btn-secondary{background:var(--canvas);color:var(--ink);border-color:var(--hairline)}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+/* 히어로 7:5 */
+.hero{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center;padding-top:96px}
+.hero .lead{font-size:20px;line-height:1.55;max-width:26em;margin-top:24px;color:var(--body)}
+.hero-card{position:relative;aspect-ratio:1/1;background:var(--surface-soft);border-radius:24px;overflow:hidden}
+.clay{position:absolute;box-shadow:inset -10px -12px 22px rgba(0,0,0,.2),inset 6px 6px 14px rgba(255,255,255,.35),0 16px 22px -12px rgba(0,0,0,.35)}
+.c1{width:34%;aspect-ratio:1;border-radius:50%;background:var(--pink);top:7%;left:6%}
+.c2{width:30%;aspect-ratio:1;border-radius:28%;background:var(--ochre);top:10%;right:7%;transform:rotate(12deg)}
+.c3{width:44%;height:30%;border-radius:999px 999px 0 0;background:var(--teal);bottom:0;left:4%}
+.c4{width:22%;aspect-ratio:1;border-radius:50%;background:var(--lavender);bottom:8%;right:8%}
+.c5{width:14%;aspect-ratio:1;border-radius:50%;background:var(--peach);top:46%;left:4%}
+.photo{position:absolute;left:50%;top:50%;width:44%;aspect-ratio:3/4;transform:translate(-50%,-48%);border-radius:999px 999px 20px 20px;overflow:hidden;background:var(--mint);border:6px solid var(--canvas);display:grid;place-items:center;text-align:center;font-size:13px;font-weight:500;color:var(--ink);padding:8px}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* 소개 */
+.about{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:start}
+.card{border-radius:16px;padding:24px}
+.cream{background:var(--surface-card)}
+.cv{display:grid;grid-template-columns:72px 1fr;gap:12px 16px;margin:0}
+.cv dt{font-size:14px;font-weight:600;color:var(--ink)}
+.cv dd{margin:0;font-size:15px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:20px 0 0;padding:0}
+.pills li{background:var(--surface-card);border-radius:9999px;padding:6px 16px;font-size:13px;font-weight:500;color:var(--ink)}
+
+/* 표 */
+.mock{background:var(--canvas);border:1px solid var(--hairline);border-radius:16px;padding:24px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
+th,td{text-align:left;padding:12px;border-bottom:1px solid var(--hairline);vertical-align:top}
+th{font-size:13px;font-weight:600;color:var(--ink)}
+tr:last-child td{border-bottom:0}
+
+/* 컬러 카드 */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.fc{border-radius:24px;padding:32px;color:var(--ink);min-height:260px}
+.fc h3{color:inherit;margin-bottom:14px}
+.fc.pink{background:var(--pink)}
+.fc.teal{background:var(--teal)}
+.fc.lavender{background:var(--lavender)}
+.fc.peach{background:var(--peach)}
+.fc.ochre{background:var(--ochre)}
+.dark,.dark h3{color:#fff}
+.rows{margin:0;padding:0;list-style:none}
+.rows li{padding:12px 0;border-top:1px solid rgba(10,10,10,.18)}
+.rows b{display:block;font-weight:600;font-size:14px}
+
+/* 직접 채울 부분 표시 */
+.todo{background:rgba(232,185,74,.32);border-radius:4px;padding:0 4px}
+.dark .todo{background:rgba(255,255,255,.22)}
+
+/* 연락처 띠 */
+.cta{background:var(--surface-soft);border-radius:24px;padding:80px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.cta h2{font-size:40px}
+
+footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:14px;color:var(--body)}
+
+/* 태블릿 */
+@media (max-width:1024px){
+  .grid3{grid-template-columns:1fr 1fr}
+  .cta{padding:48px}
+}
+/* 모바일 */
+@media (max-width:768px){
+  h1{font-size:36px;letter-spacing:-1.2px}
+  h2{font-size:28px}
+  .wrap{padding:0 20px}
+  section{padding-top:64px}
+  .hero{grid-template-columns:1fr;gap:32px;padding-top:48px}
+  .about,.grid2,.grid3,.cta{grid-template-columns:1fr}
+  .cta{padding:32px 24px;gap:24px}
+  .fc{padding:24px;min-height:0}
+  .burger{display:block}
+  .menu{display:none;position:absolute;top:64px;left:0;right:0;background:var(--canvas);flex-direction:column;gap:0;padding:8px 20px 16px;border-bottom:1px solid var(--hairline)}
+  .menu.open{display:flex}
+  .menu a{display:block;padding:14px 0;font-size:16px}
+  .nav .btn{display:none}
+  footer{margin-top:64px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">OOO 교수</a>
+    <ul class="menu" id="menu">
+      <li><a href="#about">소개</a></li>
+      <li><a href="#undergrad">학부</a></li>
+      <li><a href="#grad">대학원</a></li>
+      <li><a href="#institutes">연구소·기관</a></li>
+      <li><a href="#contact">연락처</a></li>
+    </ul>
+    <a class="btn btn-primary" href="#contact">연락하기</a>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+
+    <!-- 히어로 -->
+    <div class="hero">
+      <div>
+        <h1>OOO 교수</h1>
+        <p class="lead">명지대학교 아동학과 교수. 아동가족심리치료 전공에서 놀이치료 트랙을 이끌고 있습니다.</p>
+        <p class="lead" style="margin-top:12px"><span class="todo">[한 줄 소개를 적어주세요. 예: 아이와 가족의 마음이 자라는 과정을 연구하고 돕습니다.]</span></p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contact">연락하기</a>
+          <a class="btn btn-secondary" href="#grad">대학원 안내</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-hidden="false">
+        <span class="clay c1"></span><span class="clay c2"></span><span class="clay c3"></span><span class="clay c4"></span><span class="clay c5"></span>
+        <!-- ✏️ 수정 2: images 폴더에 profile.jpg를 올리면 사진이 자동으로 나옵니다 -->
+        <div class="photo">사진을<br>넣어주세요<img src="images/profile.jpg" alt="OOO 교수 프로필 사진" onerror="this.remove()"></div>
+      </div>
+    </div>
+
+    <!-- 소개 -->
+    <section id="about">
+      <h2>소개</h2>
+      <div class="about">
+        <div>
+          <p><span class="todo">[소개글을 적어주세요. 연구 철학, 주요 활동, 학생들에게 하고 싶은 말 등 3~5문장 정도면 충분합니다.]</span></p>
+          <ul class="pills" aria-label="연구 분야">
+            <li>놀이치료</li>
+            <li>아동가족심리치료</li>
+            <li><span class="todo">[분야 추가]</span></li>
+            <li><span class="todo">[분야 추가]</span></li>
+          </ul>
+        </div>
+        <div class="card cream">
+          <h3 style="margin-bottom:18px;font-size:18px">이력</h3>
+          <dl class="cv">
+            <dt>학력</dt>
+            <dd><span class="todo">[○○대학교 박사 (전공), 연도]</span><br><span class="todo">[○○대학교 석사 (전공), 연도]</span></dd>
+            <dt>경력</dt>
+            <dd>명지대학교 아동학과 교수 (<span class="todo">[연도]</span>~현재)<br><span class="todo">[주요 경력 추가]</span></dd>
+            <dt>자격</dt>
+            <dd><span class="todo">[예: 놀이심리상담사 1급 등]</span></dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 학부 -->
+    <section id="undergrad">
+      <h2>학부</h2>
+      <p class="sub">명지대학교 아동학과에서 담당하는 과목입니다.</p>
+      <div class="mock">
+        <table>
+          <thead><tr><th>과목명</th><th>구분</th><th>개설 학기</th><th>소개</th></tr></thead>
+          <tbody>
+            <tr><td><span class="todo">[과목명]</span></td><td>전공</td><td><span class="todo">[1학기]</span></td><td><span class="todo">[한 줄 설명]</span></td></tr>
+            <tr><td><span class="todo">[과목명]</span></td><td>전공</td><td><span class="todo">[2학기]</span></td><td><span class="todo">[한 줄 설명]</span></td></tr>
+            <tr><td><span class="todo">[과목명]</span></td><td>교양</td><td><span class="todo">[학기]</span></td><td><span class="todo">[한 줄 설명]</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 대학원 -->
+    <section id="grad">
+      <h2>대학원</h2>
+      <p class="sub">아동가족심리치료 전공의 놀이치료 트랙을 담당하고 있습니다.</p>
+      <div class="grid2">
+        <div class="fc lavender">
+          <h3>놀이치료 트랙 소개</h3>
+          <p><span class="todo">[트랙의 목표, 교육 방향, 수련 과정, 졸업 후 진로를 적어주세요.]</span></p>
+          <p><b>입학 안내</b><br><span class="todo">[모집 시기, 지원 자격 등]</span> 자세한 내용은 <a href="https://www.mju.ac.kr" target="_blank" rel="noopener">명지대학교 홈페이지</a>에서 확인해 주세요.</p>
+        </div>
+        <div class="fc peach">
+          <h3>커리큘럼</h3>
+          <ul class="rows">
+            <li><b>공통 필수</b><span class="todo">[과목명, 과목명, ...]</span></li>
+            <li><b>놀이치료 트랙</b><span class="todo">[과목명, 과목명, ...]</span></li>
+            <li><b>실습·수련</b><span class="todo">[과목명, 과목명, ...]</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 연구소·기관 -->
+    <section id="institutes">
+      <h2>연구소·기관</h2>
+      <p class="sub">아이와 가족, 지역사회를 위해 함께 운영하는 연구소와 기관입니다.</p>
+      <div class="grid3">
+        <div class="fc pink dark">
+          <h3>아동가족심리치료연구소</h3>
+          <p><span class="todo">[소개와 주요 활동: 치료·상담, 연구, 교육 프로그램 등]</span></p>
+        </div>
+        <div class="fc teal dark">
+          <h3>지역사회문화연구소</h3>
+          <p><span class="todo">[소개와 주요 활동]</span></p>
+        </div>
+        <div class="fc ochre">
+          <h3>은평구마음건강쉼터</h3>
+          <p><span class="todo">[기관 소개, 운영 프로그램, 이용 안내]</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 연락처 -->
+    <section id="contact">
+      <div class="cta">
+        <div>
+          <h2>연락처</h2>
+          <p>연구, 수업, 대학원 진학에 대한 문의는 이메일로 보내 주세요.</p>
+          <div class="btn-row"><a class="btn btn-primary" href="mailto:example@mju.ac.kr">이메일 보내기</a></div>
+        </div>
+        <dl class="cv" style="grid-template-columns:80px 1fr">
+          <dt>이메일</dt><dd><span class="todo">example@mju.ac.kr</span></dd>
+          <dt>연구실</dt><dd><span class="todo">[건물명 · 호수]</span></dd>
+          <dt>전화</dt><dd><span class="todo">[학과 사무실 번호]</span></dd>
+          <dt>학과</dt><dd><a href="https://www.mju.ac.kr" target="_blank" rel="noopener">명지대학교 아동학과</a></dd>
+        </dl>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 OOO. 명지대학교 아동학과</div>
+</footer>
+
+<script>
+// 모바일 메뉴 열고 닫기
+(function(){
+  var b=document.getElementById('burger'), m=document.getElementById('menu');
+  function set(o){ m.classList.toggle('open',o); b.setAttribute('aria-expanded',o); b.textContent=o?'✕':'☰'; }
+  b.addEventListener('click',function(){ set(!m.classList.contains('open')); });
+  m.addEventListener('click',function(e){ if(e.target.tagName==='A') set(false); });
+})();
+</script>
+</body>
+</html>
