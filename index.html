@@ -3,9 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- ✏️ 수정 1: OOO를 교수님 성함으로 바꾸세요 -->
-<title> 한유진 교수| 명지대학교 아동학과</title>
-<meta name="description" content="명지대학교 미디어휴먼라이프대학 아동학전공 한유진 교수 홈페이지. 아동가족심리치료 전공 놀이치료 트랙.">
+<title>YOUJIN HAN | Professor, Dept. of Child Studies | 명지대학교 아동학과</title>
+<meta name="description" content="명지대학교 아동학과 한유진 교수 홈페이지. 아동가족심리치료 전공 놀이치료 트랙.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
@@ -60,6 +59,7 @@ section{padding:96px 0 0}
 .photo{position:absolute;left:50%;top:50%;width:44%;aspect-ratio:3/4;transform:translate(-50%,-48%);border-radius:999px 999px 20px 20px;overflow:hidden;background:var(--mint);border:6px solid var(--canvas);display:grid;place-items:center;text-align:center;font-size:13px;font-weight:500;color:var(--ink);padding:8px}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 
+.en{font-size:18px;font-style:italic;font-weight:400;color:var(--muted);margin:14px 0 0;letter-spacing:0}
 /* 소개 */
 .about{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:start}
 .card{border-radius:16px;padding:24px}
@@ -96,6 +96,30 @@ tr:last-child td{border-bottom:0}
 .todo{background:rgba(232,185,74,.32);border-radius:4px;padding:0 4px}
 .dark .todo{background:rgba(255,255,255,.22)}
 
+/* 연구소 카드 */
+.fc.wide{min-height:0;margin-bottom:24px}
+.fc.wide:last-child{margin-bottom:0}
+.fc a{color:inherit}
+.facts{display:grid;grid-template-columns:88px 1fr;gap:8px 16px;margin:18px 0 0;font-size:15px}
+.facts dt{font-weight:600}
+.facts dd{margin:0}
+.fc .list{margin:0 0 6px}
+.fc details{margin-top:20px;border-top:1px solid rgba(128,128,128,.4);padding-top:14px}
+.fc details summary{color:inherit;font-size:16px}
+.fc table{min-width:480px;font-size:14px}
+.fc th,.fc td{border-bottom:1px solid rgba(128,128,128,.4);padding:8px 10px;color:inherit}
+/* 연구·활동 */
+.gh{font-size:20px;margin:36px 0 14px}
+.list{margin:0;padding-left:18px;font-size:15px}
+.list li{margin-bottom:8px}
+.two{columns:2;column-gap:32px}
+.two li{break-inside:avoid}
+.plist{list-style:none;padding:0;margin:0;font-size:15px}
+.plist li{padding:10px 0;border-bottom:1px solid var(--hairline)}
+.plist li:last-child{border-bottom:0}
+.plist b{display:inline-block;width:52px;color:var(--ink);font-weight:600}
+details summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:18px}
+details[open] summary{margin-bottom:12px}
 /* 연락처 띠 */
 .cta{background:var(--surface-soft);border-radius:24px;padding:80px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .cta h2{font-size:40px}
@@ -115,6 +139,10 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
   section{padding-top:64px}
   .hero{grid-template-columns:1fr;gap:32px;padding-top:48px}
   .about,.grid2,.grid3,.cta{grid-template-columns:1fr}
+  .two{columns:1}
+  .facts{grid-template-columns:1fr;gap:2px}
+  .facts dt{margin-top:10px}
+  .plist b{display:block;width:auto}
   .cta{padding:32px 24px;gap:24px}
   .fc{padding:24px;min-height:0}
   .burger{display:block}
@@ -130,12 +158,13 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top">한유진 교수</a>
+    <a class="brand" href="#top">YOUJIN HAN</a>
     <ul class="menu" id="menu">
       <li><a href="#about">소개</a></li>
       <li><a href="#undergrad">학부</a></li>
       <li><a href="#grad">대학원</a></li>
       <li><a href="#institutes">연구소·기관</a></li>
+      <li><a href="#research">연구·활동</a></li>
       <li><a href="#contact">연락처</a></li>
     </ul>
     <a class="btn btn-primary" href="#contact">연락하기</a>
@@ -150,9 +179,9 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
     <div class="hero">
       <div>
         <h1>YOUJIN HAN</h1>
-        <p style="font-size:20px;font-weight:500;color:var(--ink);margin:16px 0 0">YOUJIN HAN<br>Professor, Dept. of Child Studies</p>
-        <p class="lead">명지대학교 아동학과 교수. 아동가족심리치료 전공에서 놀이치료 트랙을 이끌고 있습니다.</p>
-        <p class="lead" style="margin-top:12px"><span class="todo">[한 줄 소개를 적어주세요. 예: 아이와 가족의 마음이 자라는 과정을 연구하고 돕습니다.]</span></p>
+        <p class="en">Professor, Dept. of Child Studies</p>
+        <p class="lead">한유진 교수. 명지대학교 아동학과에서 아동가족심리치료 전공 놀이치료 트랙을 이끌고 있습니다.</p>
+        <p class="lead" style="margin-top:12px">아동과 가족의 건강한 성장과 회복을 연구하고 지원합니다.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="#contact">연락하기</a>
           <a class="btn btn-secondary" href="#grad">대학원 안내</a>
@@ -170,23 +199,23 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
       <h2>소개</h2>
       <div class="about">
         <div>
-          <p><span class="todo">[소개글을 적어주세요. 연구 철학, 주요 활동, 학생들에게 하고 싶은 말 등 3~5문장 정도면 충분합니다.]</span></p>
+          <p>아동기는 정서적 안정감과 건강한 관계를 바탕으로 자아를 형성하고 성장하는 중요한 시기입니다. 그러나 급변하는 현대사회에서 가족과 사회적 관계가 달라지며, 정서적·발달적 어려움을 겪는 아동이 늘고 있습니다.</p>
+          <p>놀이치료는 아동이 놀이를 통해 자신의 감정과 경험을 자연스럽게 표현하고, 심리적 회복과 건강한 성장에 이르도록 돕는 치료적 접근입니다. 아동기의 정서적 어려움에 적절히 개입하는 일은 현재의 발달뿐 아니라 이후 생애 전반의 심리적 안녕과 적응에도 중요한 의미를 갖습니다.</p>
+          <p>아동의 발달과 정서적 경험에 대한 깊이 있는 이해를 바탕으로 놀이치료와 모래놀이치료를 연구하며, 아동과 가족의 건강한 성장과 회복을 지원합니다. 다양한 놀이상담 접근과 상징적 표현 매체를 통합적으로 탐색하고, 학문적 연구와 현장 실천을 연계하여 아동의 행복한 삶과 건강한 발달에 기여하고자 합니다.</p>
           <ul class="pills" aria-label="연구 분야">
-            <li>놀이치료</li>
+            <li>아동발달</li>
             <li>아동가족심리치료</li>
-            <li><span class="todo">[분야 추가]</span></li>
-            <li><span class="todo">[분야 추가]</span></li>
+            <li>놀이치료</li>
+            <li>모래놀이치료</li>
           </ul>
         </div>
         <div class="card cream">
           <h3 style="margin-bottom:18px;font-size:18px">이력</h3>
           <dl class="cv">
             <dt>학력</dt>
-            <dd><span class="todo">[○○대학교 박사 (전공), 연도]</span><br><span class="todo">[○○대학교 석사 (전공), 연도]</span></dd>
-            <dt>경력</dt>
-            <dd>명지대학교 아동학과 교수 (<span class="todo">[연도]</span>~현재)<br><span class="todo">[주요 경력 추가]</span></dd>
-            <dt>자격</dt>
-            <dd><span class="todo">[예: 놀이심리상담사 1급 등]</span></dd>
+            <dd>서울대학교 소비자아동학과 학사 졸업<br>서울대학교 소비자아동학과 석사 졸업<br>서울대학교 소비자아동학과 박사 졸업</dd>
+            <dt>근무이력</dt>
+            <dd>현) 명지대학교 아동학과 교수<br>현) 지역사회아동문화연구소 소장<br>전) 서울대학교, 덕성여자대학교, 신구대학교, 방통대학교 강사<br>전) 나사렛대학교 아동학과 교수<br>전) 명지대학교 학생상담센터 센터장</dd>
           </dl>
         </div>
       </div>
@@ -197,12 +226,13 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
       <h2>학부</h2>
       <p class="sub">명지대학교 아동학과에서 담당하는 과목입니다.</p>
       <div class="mock">
-        <table>
-          <thead><tr><th>과목명</th><th>구분</th><th>개설 학기</th><th>소개</th></tr></thead>
+        <table style="min-width:0">
+          <thead><tr><th>과목명</th><th>개설 학기</th></tr></thead>
           <tbody>
-            <tr><td><span class="todo">[과목명]</span></td><td>전공</td><td><span class="todo">[1학기]</span></td><td><span class="todo">[한 줄 설명]</span></td></tr>
-            <tr><td><span class="todo">[과목명]</span></td><td>전공</td><td><span class="todo">[2학기]</span></td><td><span class="todo">[한 줄 설명]</span></td></tr>
-            <tr><td><span class="todo">[과목명]</span></td><td>교양</td><td><span class="todo">[학기]</span></td><td><span class="todo">[한 줄 설명]</span></td></tr>
+            <tr><td>아동권리와복지 (아동복지론)</td><td>1학기</td></tr>
+            <tr><td>아동생활지도</td><td>1학기</td></tr>
+            <tr><td>놀이지도</td><td>2학기</td></tr>
+            <tr><td>부모교육론</td><td>2학기</td></tr>
           </tbody>
         </table>
       </div>
@@ -211,20 +241,25 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
     <!-- 대학원 -->
     <section id="grad">
       <h2>대학원</h2>
-      <p class="sub">아동가족심리치료 전공의 놀이치료 트랙을 담당하고 있습니다.</p>
+      <p class="sub">명지대학교 일반대학원 아동학과 아동가족심리치료전공(놀이치료 트랙) 한유진 교수 연구실입니다.</p>
       <div class="grid2">
         <div class="fc lavender">
-          <h3>놀이치료 트랙 소개</h3>
-          <p><span class="todo">[트랙의 목표, 교육 방향, 수련 과정, 졸업 후 진로를 적어주세요.]</span></p>
-          <p><b>입학 안내</b><br><span class="todo">[모집 시기, 지원 자격 등]</span> 자세한 내용은 <a href="https://www.mju.ac.kr" target="_blank" rel="noopener">명지대학교 홈페이지</a>에서 확인해 주세요.</p>
+          <h3>연구실 소개</h3>
+          <p>전생애 놀이치료, 모래놀이치료, 명상과 심리치료, 부모상담 및 가족치료, 발달 및 재활심리치료 등의 분야에서 SSCI급 국내외 학술논문을 게재하는 등 질 높은 연구와 다양한 심리치료 관련 정부 프로젝트를 진행하고 있습니다.</p>
+          <p>최신 흐름에 맞춘 훈련과 연구에 기반한 아동상담 및 가족상담 전문가 양성을 목표로, 다양한 MOU 기관을 통한 현장실습과 자격증 취득이 용이한 체계적인 커리큘럼을 운영하고 있습니다.</p>
+          <h3 style="font-size:18px;margin:22px 0 8px">세부 연구 분야</h3>
+          <ul class="list"><li>①놀이치료 이론/프로그램 개발 및 적용</li><li>②모래놀이치료 이론/프로그램 개발 및 적용</li><li>③가족치료·부모-자녀 관계 프로그램</li><li>④보육놀이치료 Service-learning 프로그램</li><li>⑤심리치료 척도 개발 및 타당화</li><li>⑥마음챙김 명상과 치료자의 자기돌봄 프로그램</li><li>⑦국가재난 심리지원회복 프로그램</li><li>⑧비대면 놀이치료</li></ul>
+          <p style="margin-top:14px"><b>입학 안내</b><br><span class="todo">[모집 시기, 지원 자격 등]</span> 자세한 내용은 <a href="https://www.mju.ac.kr" target="_blank" rel="noopener">명지대학교 홈페이지</a>에서 확인해 주세요.</p>
         </div>
         <div class="fc peach">
-          <h3>커리큘럼</h3>
-          <ul class="rows">
-            <li><b>공통 필수</b><span class="todo">[과목명, 과목명, ...]</span></li>
-            <li><b>놀이치료 트랙</b><span class="todo">[과목명, 과목명, ...]</span></li>
-            <li><b>실습·수련</b><span class="todo">[과목명, 과목명, ...]</span></li>
-          </ul>
+          <h3>교과과정</h3>
+          <p>교과과정은 아래 5개 영역으로 구성되며, 각 영역은 기초, 심화, 현장실습의 3단계로 운영됩니다.</p>
+          <ul class="rows"><li>전생애 놀이치료</li><li>분석심리학과 모래놀이치료</li><li>마음챙김 명상과 놀이치료</li><li>부모상담 및 가족치료</li><li>발달 및 재활심리치료</li></ul>
+          <h3 style="font-size:18px;margin:22px 0 8px">현장실습과 멘토링</h3>
+          <p>교내 아동가족심리치료연구센터, 지역사회아동문화연구소, 은평구마음건강심(心)터, 다미안가족상담센터와 MOU 기관(어린이집, 유치원, 초등학교, 보육원 등)에서 실습과 임상 경험을 쌓을 수 있습니다. 석·박사 1대1 매칭 멘토링과 기관 수퍼바이저와의 Teaching 시스템으로 체계적인 현장실습을 돕습니다.</p>
+          <h3 style="font-size:18px;margin:22px 0 8px">취득 가능한 자격</h3>
+          <p>발달재활바우처(놀이심리영역) 제공인력 요건을 충족할 수 있고, 임상심리사, 청소년상담사와 주요 학회(한국놀이치료학회, 한국모래놀이치료학회, 국제모래놀이치료학회, 한국생애놀이치료학회, 한국아동심리치료학회, 한국아동학회, 한국영유아정신건강학회, 한국상담학회, 한국상담심리학회, 한국부부가족상담협회, 한국PnP전문가협회 등)의 자격증 취득 기반을 제공합니다.</p>
+          <p style="font-size:14px">※ 발달재활서비스 제공인력 및 놀이치료, 모래놀이치료, 가족치료 등 관련 학회 자격인증 교육과정</p>
         </div>
       </div>
     </section>
@@ -233,20 +268,71 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
     <section id="institutes">
       <h2>연구소·기관</h2>
       <p class="sub">아이와 가족, 지역사회를 위해 함께 운영하는 연구소와 기관입니다.</p>
-      <div class="grid3">
-        <div class="fc pink dark">
-          <h3>아동가족심리치료연구소</h3>
-          <p><span class="todo">[소개와 주요 활동: 치료·상담, 연구, 교육 프로그램 등]</span></p>
-        </div>
-        <div class="fc teal dark">
-          <h3>지역사회문화연구소</h3>
-          <p><span class="todo">[소개와 주요 활동]</span></p>
-        </div>
-        <div class="fc ochre">
-          <h3>은평구마음건강쉼터</h3>
-          <p><span class="todo">[기관 소개, 운영 프로그램, 이용 안내]</span></p>
-        </div>
+
+      <div class="fc wide pink dark">
+        <h3>아동가족심리치료연구소</h3>
+        <p>아동·청소년과 성인의 건전한 성장과 발달, 건강한 가정을 도모하며, 통합적인 심리치료 모델을 연구·개발하는 연구소입니다. 매년 학술지를 발간하고 있습니다.</p>
+        <dl class="facts"><dt>설립</dt><dd>2001년 12월 1일</dd><dt>연구소장</dt><dd>김정민, 한유진 (공동소장)</dd><dt>위치</dt><dd>명지대학교 인문캠퍼스 국제관 4127호</dd></dl>
+        <h3 style="font-size:18px;margin:22px 0 8px">설립목적</h3>
+        <ul class="list"><li>아동·청소년 및 성인의 건전한 성장과 발달 및 건강한 가정을 도모한다.</li><li>개인의 심리 문제와 또래 및 가족관계 문제 등의 해결을 돕는다.</li><li>통합적인 심리치료 모델을 연구 개발하여 가정과 지역사회 복지에 기여한다.</li><li>워크샵, 학술대회 및 수퍼비전 등의 수련 과정을 통해 체계적인 상담자 교육을 도모한다.</li><li>매년 학술지 발간을 통해 상담 학문의 연구 및 발전에 기여한다.</li></ul>
+        <details><summary>주요 활동 · 정기 간행물</summary>
+          <h3 style="font-size:16px;margin:14px 0 6px">특강·워크숍</h3>
+          <ul class="list"><li>2025.05.12 · 예비 아동전문가를 위한 성교육 실전가이드 (명지대학교)</li><li>2023.06.29 · 발달아동 검사 결과를 통한 상담 및 부모상담에의 적용 (명지대학교)</li><li>2022.05.16 · 애니메이션과 그림책으로 보는 분석심리학 (명지대학교)</li><li>2021.01.11 · 인지행동놀이치료에서의 다양한 매체 활용 실습 (ZOOM)</li><li>2019.12.13 · 놀이치료 장면에서 미술매체 활용을 위한 집단 워크샵 (명지대학교)</li><li>2018.08.23 · ADHD 아동의 이해와 개입 (명지대학교)</li><li>2017.05.12 · 언어촉진을 위한 놀이치료 (명지대학교)</li></ul>
+          <h3 style="font-size:16px;margin:14px 0 6px">정기 간행물</h3>
+          <p>연구소 논문집 「아동가족치료연구(THE STUDY OF CHILD-FAMILY THERAPY)」를 매년 3월 발간하고 있습니다. (2017년 15집 ~ 2025년 23집)</p>
+        </details>
       </div>
+
+      <div class="fc wide teal dark">
+        <h3>지역사회아동문화연구소</h3>
+        <p>명지대학교 대학원 아동학과 아동·가족 심리치료 전공 내 교책중점연구소로, 전 생애적 접근에 기반하여 아동과 가족의 삶의 질 향상을 목표로 합니다.</p>
+        <dl class="facts"><dt>설립</dt><dd>2019년 3월</dd><dt>소장</dt><dd>한유진 (일반대학원 아동학과 교수)</dd><dt>간사</dt><dd>이혜민 (지역사회아동문화연구소 연구교수)</dd><dt>연구위원</dt><dd>정가윤, 김진욱, 김지현 (이상 일반대학원 아동학과 교수), 박윤현 (일반대학원 아동학과 조교수), 최수연 (교육대학원 유아교육전공 조교수)</dd><dt>홈페이지</dt><dd><a href="https://blog.naver.com/mju_childlab" target="_blank" rel="noopener">blog.naver.com/mju_childlab</a></dd></dl>
+        <h3 style="font-size:18px;margin:22px 0 8px">설립목적</h3>
+        <ul class="list"><li>아동과 가족의 삶의 질 향상을 위한 실천·이론 통합형 거점 기관 운영</li><li>지역사회 심리건강과 아동친화적 사회 실현에 기여할 수 있는 전생애 통합적 접근 기반 연구수행</li><li>실용적 전문연구와 융합적 심리치료 기반의 학문-현장-교육 통합 허브 구축</li></ul>
+        <h3 style="font-size:18px;margin:22px 0 8px">연구분야(주요 사업)</h3>
+        <ul class="list"><li>전생애 발달 연구 및 지원사업(아동, 가족, 부모, 노인, 장애인)</li><li>보육 및 교육 기관과 연계한 심리·정서·발달 지원사업</li><li>검사 도구 개발 및 효과 검증</li><li>심리상담, 부모교육, 심리치료 프로그램의 개발, 운영, 매뉴얼 구축</li><li>전문 치료사·상담사 양성 및 교육</li><li>발달지원 및 심리치료 관련 학문 교류 활동(연구, 학술 세미나, 학회 연계 등)</li></ul>
+        <details><summary>연도별 사업 추진 현황 (2020~2025)</summary>
+          <div style="overflow-x:auto;margin-top:6px"><table><thead><tr><th>연도</th><th>주관기관(발주처)</th><th>사업명</th></tr></thead><tbody><tr><td>2025</td><td>서울특별시교육청 유아교육진흥원</td><td>유아 정서심리지원 프로그램 개발 연구용역</td></tr><tr><td>2025</td><td>(재)한국장애인개발원 (서울특별시장애인지원센터)</td><td>발달장애인 부모교육지원 (성인권)</td></tr><tr><td>2025</td><td>문화체육관광부 (한국문화예술교육진흥원)</td><td>문화로 치유 지원사업 「마음치유, 봄처럼」</td></tr><tr><td>2025</td><td>(재)한국장애인개발원 (서울특별시장애인지원센터)</td><td>발달장애인 부모교육지원사업 (영유아기)</td></tr><tr><td>2024</td><td>(재)한국장애인개발원 (서울특별시장애인지원센터)</td><td>발달장애인 부모교육지원사업 (영유아기)</td></tr><tr><td>2024</td><td>문화체육관광부 (한국문화예술교육진흥원)</td><td>문화예술치유 프로그램 지원사업 「마음치유, 봄처럼」 (치유도, 예술로)</td></tr><tr><td>2024</td><td>문화체육관광부 (한국문화예술교육진흥원)</td><td>문화예술치유 프로그램 지원사업 「마음치유, 봄처럼」 (치매안심센터 협력)</td></tr><tr><td>2023</td><td>(재)한국장애인개발원 (서울특별시장애인지원센터)</td><td>발달장애인 부모교육지원사업 (영유아기)</td></tr><tr><td>2023</td><td>문화체육관광부 (한국문화예술교육진흥원)</td><td>문화예술치료 프로그램 지원사업 「마음치유, 봄처럼」 (치매안심센터 협력)</td></tr><tr><td>2023</td><td>문화체육관광부 (한국문화예술교육진흥원)</td><td>문화예술치료 프로그램 지원사업 「마음치유, 봄처럼」 (교육부 협력)</td></tr><tr><td>2023</td><td>여성가족부</td><td>건강한 가족을 위한 가족지원사업</td></tr><tr><td>2022</td><td>(재)한국장애인개발원 (서울특별시장애인지원센터)</td><td>발달장애인 부모교육지원사업 (영유아기)</td></tr><tr><td>2022</td><td>문화체육관광부 (한국문화예술교육진흥원)</td><td>문화예술치유 프로그램 지원사업 「찾아가는 예술처방전」 (치매안심센터 협력)</td></tr><tr><td>2022</td><td>문화체육관광부 (한국문화예술교육진흥원)</td><td>문화예술치유 프로그램 지원사업 「찾아가는 예술처방전」 (교육부 협력)</td></tr><tr><td>2021</td><td>여성가족부</td><td>가족소통·참여 사업</td></tr><tr><td>2021</td><td>(재)한국장애인개발원 (서울특별시장애인지원센터)</td><td>발달장애인 성(性)인권 부모교육지원사업</td></tr><tr><td>2020</td><td>(재)한국장애인개발원 (서울특별시장애인지원센터)</td><td>성인전환기 발달장애인 자녀 진로상담 및 코칭사업</td></tr><tr><td>2020</td><td>문화체육관광부 (한국문화예술교육진흥원)</td><td>문화예술치료 프로그램 지원사업 (부처협력형)</td></tr><tr><td>2020</td><td>문화체육관광부 (한국문화예술교육진흥원)</td><td>문화예술치유 프로그램 지원사업 (기획형)</td></tr></tbody></table></div>
+        </details>
+      </div>
+
+      <div class="fc wide ochre">
+        <h3>은평구마음건강심터</h3>
+        <p>지역주민의 정신건강 증진을 위해 은평구청, 불광롯데캐슬, 명지대학교 아동학과 지역사회아동문화연구소가 협약을 맺고 운영하는 새로운 형태의 상담센터입니다. 영아부터 노인까지 지역주민의 전생애 발달 과정을 돕는 다양한 상담 및 교육 프로그램을 개발하고 제공합니다.</p>
+        <dl class="facts"><dt>위치</dt><dd>서울특별시 은평구 불광로 64 불광롯데캐슬 아파트 단지 내</dd><dt>운영시간</dt><dd>월~토 10:00~20:00 (12:00~13:00 점심시간, 일요일 휴무)</dd><dt>상담 신청</dt><dd>전화 02-351-3642<br>메일 <a href="mailto:maeum-sim@naver.com">maeum-sim@naver.com</a><br><a href="https://blog.naver.com/maeum-sim/222675573482" target="_blank" rel="noopener">블로그에서 안내 보기</a></dd></dl>
+        <p style="margin-top:18px">은평구청 「마음건강심터 심리상담 용역」을 2022년, 2023년, 2025년에 연구책임자로 수행했습니다.</p>
+      </div>
+    </section>
+
+    <!-- 연구·활동 -->
+    <section id="research">
+      <h2>연구·활동</h2>
+      <h3 class="gh">연구 프로젝트 (연구책임자)</h3>
+      <div class="mock"><ul class="plist">
+<li><b>2026</b>경상북도교육청 「학교 내 고립·은둔 위험학생의 조기발견 및 회복지원체계 구축 방안 연구」</li>
+<li><b>2025</b>은평구청 「마음건강심터 심리상담 용역」</li>
+<li><b>2025</b>문화체육관광부 「마음치유, 봄처럼」</li>
+<li><b>2025</b>(재)한국장애인개발원 「발달장애인 부모교육지원사업(영유아기)」</li>
+<li><b>2025</b>서울시유아교육진흥원 「2025년 유아 정서·심리지원 프로그램 개발」</li>
+<li><b>2024</b>(재)한국장애인개발원 「맘 스타 칼리지」</li>
+<li><b>2024</b>한국문화예술교육진흥원 「마음, 깨우다」</li>
+<li><b>2023</b>은평구청 「마음건강심터 심리상담 용역」</li>
+<li><b>2023</b>(재)한국장애인개발원 「맘 스타 칼리지」</li>
+<li><b>2023</b>문화체육관광부 「온 뜰에 꽃 피움」</li>
+<li><b>2023</b>문화체육관광부 「연두 빛 봄을 꿈꾸다」</li>
+<li><b>2023</b>여성가족부 「해피 더 어부바」</li>
+<li><b>2022</b>은평구청 「마음건강심터 심리상담 용역」</li>
+<li><b>2022</b>(재)한국장애인개발원 「맘 스타: 빛나는 사랑」</li>
+</ul></div>
+      <div class="grid2" style="margin-top:24px">
+        <div class="card cream"><h3 style="font-size:18px;margin-bottom:14px">저서</h3><ul class="list"><li>어린이집 원장 사전직무교육 (2024, 학지사)</li><li>보육놀이치료 (2024, 학지사)</li><li>마인드 커넥트 비대면 놀이치료 (2022, 학지사)</li><li>재미있고 쉬운 예술놀이치료기법 (2022, 학지사)</li><li>(아이와 교사가 즐거운) 놀이지도 (2016, 양서원)</li><li>아동문학 (2013, 양서원)</li><li>모래놀이치료: 심리치료사를 위한 지침서 (2012, 학지사)</li><li>영유아 안전, 건강교육 (2011, 창지사)</li><li>아동복지: 이론과 실천 (2011, 학지사)</li><li>부모교육 (2010, 학지사)</li><li>아동문학 (2009, 양서원)</li></ul></div>
+        <div class="card cream"><h3 style="font-size:18px;margin-bottom:14px">활동경력</h3><ul class="list"><li>한국아동학회 편집이사·자격관리이사</li><li>한국가정관리학회 이사</li><li>한국방과후아동지도학회 이사</li><li>한국놀이치료학회 이사</li><li>한국아동심리치료학회 상임이사</li><li>한국모래놀이치료학회 이사</li><li>한국인간발달학회 편집위원·자격관리위원</li><li>한국아동심리재활학회 편집위원</li><li>한국생애놀이치료학회 회장</li></ul></div>
+      </div>
+      <details class="mock" style="margin-top:24px">
+        <summary>논문 (19편)</summary>
+        <ul class="list"><li>감정표현불능 성향 부모의 정서적 통찰을 위한 비대면 집단 포커싱 미술놀이치료 프로그램 개발 및 효과: 유아기 자녀를 둔 어머니를 중심으로 (2024, 한국예술심리치료학회)</li><li>포스트 코로나19에서 놀이치료자의 경험에 관한 질적분석 (2024, 한국놀이치료학회)</li><li>초기 청소년의 수줍음이 또래 관계에 미치는 영향에서 사회적 불안 매개효과: 대인불안, 수행불안 중심으로 (2024, 한국청소년학회)</li><li>The mixed blessing of coworker support: understanding family-work conflict, emotional exhaustion, and job satisfaction (2023, Baltic Journal of Management)</li><li>남편의 양육참여가 만2세 사회정서발달에 미치는 영향: 어머니 양육스트레스와 어머니 양육효능감의 이중매개효과 (2023, 열린부모교육학회)</li><li>어머니의 자기성찰이 유아의 의도적 통제에 미치는 영향: 부정적 정서에 대한 어머니 반응의 매개효과 (2023, 한국아동심리치료학회)</li><li>아동기 애착 트라우마 경험이 관계적 공격성에 미치는 영향에서 적대적 귀인편향의 매개효과 (2023, 한국아동심리치료학회)</li><li>아동의 심리발달 과정에서 전쟁놀이 의미에 대한 고찰: 만7세 남아의 놀이치료 단일 사례를 중심으로 (2023, 한국생애놀이치료학회)</li><li>중년 여성을 위한 마음챙김놀이를 활용한 자아정체감 재형성 집단모래놀이치료 프로그램 효과 (2023, 한국놀이치료학회)</li><li>어머니의 스마트폰 중독 경향성이 유아의 자아탄력성에 미치는 영향: 어머니의 놀이참여 매개효과 (2023, 인문사회21)</li><li>놀이치료자의 완벽주의가 치료적 동맹에 미치는 영향: 자기격려의 매개효과를 중심으로 (2023, 한국아동심리치료학회)</li><li>유아기 부모역량 강화를 위한 비대면 부모코칭프로그램 개발 및 효과 (2023, 한국코칭학회)</li><li>성인의 지각된 통제감이 적응수행에 미치는 영향: 눈치, 놀이성의 매개효과를 중심으로 (2022, 인문사회21)</li><li>아동의 문제행동유형과 성별에 따라 놀이치료과정에서 나타나는 놀잇감 유형 분석 (2022, 한국아동심리치료학회)</li><li>성인초기 미혼남녀의 유기불안이 관계중독에 미치는 영향 (2022, 한국생애놀이치료학회)</li><li>2030세대의 정당한 세상에 대한 믿음이 울분에 미치는 영향 (2022, 한국생애놀이치료학회)</li><li>아동기 대인간 외상경험과 불안정 성인애착과의 관계에서 내면화된 수치심의 매개효과 (2022, 한국놀이치료학회)</li><li>발달장애 형제를 둔 비장애 중고등학생이 지각하는 사회적 지지가 정서표현양가성에 미치는 영향: 자아탄력성의 매개 효과 (2022, 한국정서행동장애학회)</li><li>아동이 지각하는 부모의 또래 비교행위가 아동의 학업적 자기효능감에 미치는 영향: 부적응적 완벽주의의 매개 효과 (2022, 가정과삶의질학회)</li></ul>
+      </details>
+      <div class="card cream" style="margin-top:24px"><h3 style="font-size:18px;margin-bottom:14px">자격·수련</h3><ul class="list two"><li>World Association for Infant Mental Health 정회원</li><li>Association for Play Therapy 정회원</li><li>International Society for Sandplay Therapy (ISST) 정회원</li><li>한국모래놀이치료학회 모래놀이치료 교육전문가 및 수퍼바이저</li><li>한국모래놀이치료학회 놀이치료 수퍼바이저</li><li>한국아동심리치료학회 놀이치료 수퍼바이저</li><li>한국생애놀이치료학회 놀이치료 교육전문가 및 수퍼바이저</li><li>한국아동학회 아동상담 지도감독 전문가</li><li>한국놀이치료학회 교육전문가 및 수퍼바이저</li><li>한국심리운동협회 심리운동 치료사</li><li>부모코칭프로그램(Active Parenting) 지도자</li><li>건강한 가족공동체 전문가</li><li>사회복지사 2급</li><li>보육교사 1급</li><li>어린이집 시설장 자격증</li></ul></div>
     </section>
 
     <!-- 연락처 -->
@@ -255,12 +341,12 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
         <div>
           <h2>연락처</h2>
           <p>연구, 수업, 대학원 진학에 대한 문의는 이메일로 보내 주세요.</p>
-          <div class="btn-row"><a class="btn btn-primary" href="mailto:example@mju.ac.kr">이메일 보내기</a></div>
+          <div class="btn-row"><a class="btn btn-primary" href="mailto:yjhan@mju.ac.kr">이메일 보내기</a></div>
         </div>
         <dl class="cv" style="grid-template-columns:80px 1fr">
-          <dt>이메일</dt><dd><span class="todo">example@mju.ac.kr</span></dd>
-          <dt>연구실</dt><dd><span class="todo">[건물명 · 호수]</span></dd>
-          <dt>전화</dt><dd><span class="todo">[학과 사무실 번호]</span></dd>
+          <dt>이메일</dt><dd><a href="mailto:yjhan@mju.ac.kr">yjhan@mju.ac.kr</a></dd>
+          <dt>연구실</dt><dd>종합관 4층 (S1406)</dd>
+          <dt>전화</dt><dd>02-300-0604</dd>
           <dt>학과</dt><dd><a href="https://www.mju.ac.kr" target="_blank" rel="noopener">명지대학교 아동학과</a></dd>
         </dl>
       </div>
