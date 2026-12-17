@@ -7,107 +7,100 @@
 <meta name="description" content="명지대학교 아동학과 한유진 교수 홈페이지. 아동가족심리치료 전공 놀이치료 트랙.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=Noto+Sans+KR:wght@300..700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0a0a0a; --primary-active:#1f1f1f; --body:#3a3a3a; --muted:#6a6a6a; --hairline:#e5e5e5;
-  --canvas:#fffaf0; --surface-soft:#faf5e8; --surface-card:#f5f0e0;
-  --pink:#ff4d8b; --teal:#1a3a3a; --lavender:#b8a4ed; --peach:#ffb084; --ochre:#e8b94a; --mint:#a4d4c5; --coral:#ff6b5a;
+  --ink:#000; --hair:#e6e6e6; --hair2:#f1f1f1; --soft:#f7f7f5;
+  --lime:#dceeb1; --lilac:#c5b0f4; --cream:#f4ecd6; --pink:#efd4d4; --mint:#c8e6cd; --navy:#1f1d3d;
   --font:"Inter","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--canvas);color:var(--body);font-family:var(--font);font-size:16px;line-height:1.65}
-h1,h2,h3{color:var(--ink);font-family:var(--font);font-weight:500;margin:0}
-h1{font-size:72px;line-height:1.05;letter-spacing:-2.5px}
-h2{font-size:40px;line-height:1.15;letter-spacing:-1px;margin-bottom:12px}
-h3{font-size:24px;line-height:1.3;letter-spacing:-.3px;font-weight:600}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--font);font-weight:400;font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;font-feature-settings:"kern"}
+p,li,dd,td{text-wrap:pretty}
+a,.facts dd,td,th{overflow-wrap:anywhere}
+a{color:inherit}
+h1,h2,h3{margin:0;color:inherit}
+h1{font-size:86px;font-weight:340;line-height:1;letter-spacing:-1.72px}
+h2{font-size:44px;font-weight:340;line-height:1.15;letter-spacing:-.96px;margin-bottom:16px}
+h3{font-size:24px;font-weight:600;line-height:1.4;letter-spacing:-.2px}
 p{margin:0 0 14px}
-a{color:var(--ink)}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 40px}
 section{padding:96px 0 0}
-.sub{max-width:40em;margin-bottom:40px}
+.sub{max-width:38em;margin-bottom:40px}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.54px;text-transform:uppercase;margin:0 0 14px}
 
 /* 상단 메뉴 */
-.nav{position:sticky;top:0;z-index:10;background:var(--canvas);height:64px;border-bottom:1px solid var(--hairline)}
+.nav{position:sticky;top:0;z-index:10;background:#fff;height:56px;border-bottom:1px solid var(--hair2)}
 .nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{font-weight:600;font-size:17px;text-decoration:none;letter-spacing:-.3px}
+.brand{font-weight:600;font-size:16px;letter-spacing:-.2px;text-decoration:none}
 .menu{display:flex;gap:28px;list-style:none;margin:0;padding:0}
-.menu a{font-size:14px;font-weight:500;text-decoration:none}
-.menu a:hover{text-decoration:underline}
-.burger{display:none;background:none;border:1px solid var(--hairline);border-radius:12px;width:44px;height:44px;font-size:20px;cursor:pointer;color:var(--ink)}
+.menu a{font-size:14px;text-decoration:none}
+.menu a:hover{text-decoration:underline;text-underline-offset:4px}
+.burger{display:none;background:#fff;border:1px solid var(--hair);border-radius:50%;width:44px;height:44px;font-size:18px;cursor:pointer;color:var(--ink)}
 
-/* 버튼 */
-.btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 20px;border-radius:12px;font:600 14px/1 var(--font);text-decoration:none;border:1px solid transparent;cursor:pointer}
-.btn-primary{background:var(--ink);color:#fff}
-.btn-primary:hover{background:var(--primary-active)}
-.btn-secondary{background:var(--canvas);color:var(--ink);border-color:var(--hairline)}
-.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+/* 알약 버튼 */
+.btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 22px;border-radius:50px;font:500 15px/1 var(--font);letter-spacing:-.1px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .12s}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:#000;color:#fff}
+.btn-secondary{background:#fff;color:#000;border-color:var(--hair)}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
 
-/* 히어로 7:5 */
-.hero{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center;padding-top:96px}
-.hero .lead{font-size:20px;line-height:1.55;max-width:26em;margin-top:24px;color:var(--body)}
-.hero-card{position:relative;aspect-ratio:1/1;background:var(--surface-soft);border-radius:24px;overflow:hidden}
-.clay{position:absolute;box-shadow:inset -10px -12px 22px rgba(0,0,0,.2),inset 6px 6px 14px rgba(255,255,255,.35),0 16px 22px -12px rgba(0,0,0,.35)}
-.c1{width:34%;aspect-ratio:1;border-radius:50%;background:var(--pink);top:7%;left:6%}
-.c2{width:30%;aspect-ratio:1;border-radius:28%;background:var(--ochre);top:10%;right:7%;transform:rotate(12deg)}
-.c3{width:44%;height:30%;border-radius:999px 999px 0 0;background:var(--teal);bottom:0;left:4%}
-.c4{width:22%;aspect-ratio:1;border-radius:50%;background:var(--lavender);bottom:8%;right:8%}
-.c5{width:14%;aspect-ratio:1;border-radius:50%;background:var(--peach);top:46%;left:4%}
-.photo{position:absolute;left:50%;top:50%;width:44%;aspect-ratio:3/4;transform:translate(-50%,-48%);border-radius:999px 999px 20px 20px;overflow:hidden;background:var(--mint);border:6px solid var(--canvas);display:grid;place-items:center;text-align:center;font-size:13px;font-weight:500;color:var(--ink);padding:8px}
+/* 히어로 */
+.hero{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center;padding-top:80px}
+.hero .lead{font-size:15px;line-height:1.75;max-width:34em;margin:20px 0 0}
+.en{font-size:15px;font-style:italic;margin:22px 0 0}
+.hero-card{background:var(--lilac);border-radius:24px;padding:48px;display:grid;place-items:center}
+.photo{position:relative;overflow:hidden;width:100%;max-width:340px;aspect-ratio:4/5;border-radius:8px;background:rgba(255,255,255,.55);display:grid;place-items:center;text-align:center;font-size:14px;padding:12px}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 
-.en{font-size:18px;font-style:italic;font-weight:400;color:var(--muted);margin:14px 0 0;letter-spacing:0}
 /* 소개 */
 .about{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:start}
-.card{border-radius:16px;padding:24px}
-.cream{background:var(--surface-card)}
+.card{border-radius:24px;padding:28px}
+.soft{background:var(--soft)}
 .cv{display:grid;grid-template-columns:72px 1fr;gap:12px 16px;margin:0}
-.cv dt{font-size:14px;font-weight:600;color:var(--ink)}
+.cv dt{font-size:14px;font-weight:600}
 .cv dd{margin:0;font-size:15px}
-.pills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:20px 0 0;padding:0}
-.pills li{background:var(--surface-card);border-radius:9999px;padding:6px 16px;font-size:13px;font-weight:500;color:var(--ink)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:22px 0 0;padding:0}
+.pills li{border:1px solid var(--ink);border-radius:50px;padding:5px 16px;font-size:14px}
 
 /* 표 */
-.mock{background:var(--canvas);border:1px solid var(--hairline);border-radius:16px;padding:24px;overflow-x:auto}
+.mock{border:1px solid var(--hair);border-radius:24px;padding:24px;overflow-x:auto}
 table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
-th,td{text-align:left;padding:12px;border-bottom:1px solid var(--hairline);vertical-align:top}
-th{font-size:13px;font-weight:600;color:var(--ink)}
+th,td{text-align:left;padding:12px;border-bottom:1px solid var(--hair2);vertical-align:top}
+th{font-size:13px;font-weight:600}
 tr:last-child td{border-bottom:0}
 
-/* 컬러 카드 */
+/* 색 블록 */
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.fc{border-radius:24px;padding:32px;color:var(--ink);min-height:260px}
-.fc h3{color:inherit;margin-bottom:14px}
+.fc{border-radius:24px;padding:40px}
+.fc h3{font-size:26px;margin-bottom:16px}
+.fc.lime{background:var(--lime)}
+.fc.mint{background:var(--mint)}
 .fc.pink{background:var(--pink)}
-.fc.teal{background:var(--teal)}
-.fc.lavender{background:var(--lavender)}
-.fc.peach{background:var(--peach)}
-.fc.ochre{background:var(--ochre)}
-.dark,.dark h3{color:#fff}
-.rows{margin:0;padding:0;list-style:none}
-.rows li{padding:12px 0;border-top:1px solid rgba(10,10,10,.18)}
-.rows b{display:block;font-weight:600;font-size:14px}
-
-/* 직접 채울 부분 표시 */
-.todo{background:rgba(232,185,74,.32);border-radius:4px;padding:0 4px}
-.dark .todo{background:rgba(255,255,255,.22)}
-
-/* 연구소 카드 */
-.fc.wide{min-height:0;margin-bottom:24px}
+.fc.navy{background:var(--navy)}
+.fc.white{background:#fff;border:1px solid var(--hair)}
+.dark{color:#fff}
+.fc.wide{padding:48px;margin-bottom:24px}
 .fc.wide:last-child{margin-bottom:0}
-.fc a{color:inherit}
-.facts{display:grid;grid-template-columns:88px 1fr;gap:8px 16px;margin:18px 0 0;font-size:15px}
+.fc .list{margin:0 0 6px}
+.rows{margin:0;padding:0;list-style:none}
+.rows li{padding:12px 0;border-top:1px solid rgba(0,0,0,.18)}
+.facts{display:grid;grid-template-columns:88px 1fr;gap:8px 16px;margin:20px 0 0;font-size:15px}
 .facts dt{font-weight:600}
 .facts dd{margin:0}
-.fc .list{margin:0 0 6px}
-.fc details{margin-top:20px;border-top:1px solid rgba(128,128,128,.4);padding-top:14px}
-.fc details summary{color:inherit;font-size:16px}
-.fc table{min-width:480px;font-size:14px}
-.fc th,.fc td{border-bottom:1px solid rgba(128,128,128,.4);padding:8px 10px;color:inherit}
+.fc details{margin-top:22px;border-top:1px solid rgba(0,0,0,.2);padding-top:14px}
+.dark details{border-top-color:rgba(255,255,255,.3)}
+.fc table{min-width:0;font-size:14px}
+.fc th,.fc td{border-bottom:1px solid rgba(0,0,0,.15);padding:8px 10px}
+.dark th,.dark td{border-bottom-color:rgba(255,255,255,.25)}
+details summary{cursor:pointer;font-weight:600;font-size:16px}
+details[open] summary{margin-bottom:12px}
+.todo{background:#fff1a8;border-radius:4px;padding:0 4px}
+
 /* 연구·활동 */
 .gh{font-size:20px;margin:36px 0 14px}
 .list{margin:0;padding-left:18px;font-size:15px}
@@ -115,41 +108,39 @@ tr:last-child td{border-bottom:0}
 .two{columns:2;column-gap:32px}
 .two li{break-inside:avoid}
 .plist{list-style:none;padding:0;margin:0;font-size:15px}
-.plist li{padding:10px 0;border-bottom:1px solid var(--hairline)}
+.plist li{padding:10px 0;border-bottom:1px solid var(--hair2)}
 .plist li:last-child{border-bottom:0}
-.plist b{display:inline-block;width:52px;color:var(--ink);font-weight:600}
-details summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:18px}
-details[open] summary{margin-bottom:12px}
-/* 연락처 띠 */
-.cta{background:var(--surface-soft);border-radius:24px;padding:80px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.cta h2{font-size:40px}
+.plist b{display:inline-block;width:52px;font-weight:600}
 
-footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:14px;color:var(--body)}
+/* 연락처 */
+.cta{background:var(--cream);border-radius:24px;padding:64px 48px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.cta h2{margin-bottom:12px}
 
-/* 태블릿 */
-@media (max-width:1024px){
-  .grid3{grid-template-columns:1fr 1fr}
-  .cta{padding:48px}
-}
-/* 모바일 */
+footer{margin-top:96px;padding:64px 0 40px;border-top:1px solid var(--hair)}
+.mark{font-size:64px;font-weight:340;line-height:1.1;letter-spacing:-.96px}
+.cap{font-family:var(--mono);font-size:12px;letter-spacing:.6px;margin:20px 0 0}
+
 @media (max-width:768px){
-  h1{font-size:36px;letter-spacing:-1.2px}
-  h2{font-size:28px}
+  h1{font-size:48px;letter-spacing:-1.2px}
+  h2{font-size:32px}
+  .mark{font-size:40px}
   .wrap{padding:0 20px}
   section{padding-top:64px}
-  .hero{grid-template-columns:1fr;gap:32px;padding-top:48px}
-  .about,.grid2,.grid3,.cta{grid-template-columns:1fr}
+  .hero{grid-template-columns:1fr;gap:32px;padding-top:40px}
+  .about,.grid2,.cta{grid-template-columns:1fr}
+  .fc,.fc.wide,.cta,.hero-card{border-radius:0;margin-left:-20px;margin-right:-20px;padding:32px 20px}
+  .fc.wide{margin-bottom:0}
+  .cta{gap:24px}
+  .btn{width:auto}
+  .burger{display:block}
+  .menu{display:none;position:absolute;top:56px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 20px 16px;border-bottom:1px solid var(--hair)}
+  .menu.open{display:flex}
+  .menu a{display:block;padding:14px 0;font-size:16px}
+  .nav .btn{display:none}
   .two{columns:1}
   .facts{grid-template-columns:1fr;gap:2px}
   .facts dt{margin-top:10px}
   .plist b{display:block;width:auto}
-  .cta{padding:32px 24px;gap:24px}
-  .fc{padding:24px;min-height:0}
-  .burger{display:block}
-  .menu{display:none;position:absolute;top:64px;left:0;right:0;background:var(--canvas);flex-direction:column;gap:0;padding:8px 20px 16px;border-bottom:1px solid var(--hairline)}
-  .menu.open{display:flex}
-  .menu a{display:block;padding:14px 0;font-size:16px}
-  .nav .btn{display:none}
   footer{margin-top:64px}
 }
 </style>
@@ -188,7 +179,6 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
         </div>
       </div>
       <div class="hero-card" aria-hidden="false">
-        <span class="clay c1"></span><span class="clay c2"></span><span class="clay c3"></span><span class="clay c4"></span><span class="clay c5"></span>
         <!-- ✏️ 수정 2: images 폴더에 profile.jpg를 올리면 사진이 자동으로 나옵니다 -->
         <div class="photo">사진을<br>넣어주세요<img src="images/profile.jpg" alt="한유진 교수 프로필 사진" onerror="this.remove()"></div>
       </div>
@@ -196,6 +186,7 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
 
     <!-- 소개 -->
     <section id="about">
+      <p class="eyebrow">About</p>
       <h2>소개</h2>
       <div class="about">
         <div>
@@ -209,7 +200,7 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
             <li>모래놀이치료</li>
           </ul>
         </div>
-        <div class="card cream">
+        <div class="card soft">
           <h3 style="margin-bottom:18px;font-size:18px">이력</h3>
           <dl class="cv">
             <dt>학력</dt>
@@ -223,6 +214,7 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
 
     <!-- 학부 -->
     <section id="undergrad">
+      <p class="eyebrow">Undergraduate</p>
       <h2>학부</h2>
       <p class="sub">명지대학교 아동학과에서 담당하는 과목입니다.</p>
       <div class="mock">
@@ -240,18 +232,19 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
 
     <!-- 대학원 -->
     <section id="grad">
+      <p class="eyebrow">Graduate School</p>
       <h2>대학원</h2>
       <p class="sub">명지대학교 일반대학원 아동학과 아동가족심리치료전공(놀이치료 트랙) 한유진 교수 연구실입니다.</p>
       <div class="grid2">
-        <div class="fc lavender">
+        <div class="fc lime">
           <h3>연구실 소개</h3>
           <p>전생애 놀이치료, 모래놀이치료, 명상과 심리치료, 부모상담 및 가족치료, 발달 및 재활심리치료 등의 분야에서 SSCI급 국내외 학술논문을 게재하는 등 질 높은 연구와 다양한 심리치료 관련 정부 프로젝트를 진행하고 있습니다.</p>
           <p>최신 흐름에 맞춘 훈련과 연구에 기반한 아동상담 및 가족상담 전문가 양성을 목표로, 다양한 MOU 기관을 통한 현장실습과 자격증 취득이 용이한 체계적인 커리큘럼을 운영하고 있습니다.</p>
           <h3 style="font-size:18px;margin:22px 0 8px">세부 연구 분야</h3>
-          <ul class="list"><li>①놀이치료 이론/프로그램 개발 및 적용</li><li>②모래놀이치료 이론/프로그램 개발 및 적용</li><li>③가족치료·부모-자녀 관계 프로그램</li><li>④보육놀이치료 Service-learning 프로그램</li><li>⑤심리치료 척도 개발 및 타당화</li><li>⑥마음챙김 명상과 치료자의 자기돌봄 프로그램</li><li>⑦국가재난 심리지원회복 프로그램</li><li>⑧비대면 놀이치료</li></ul>
+          <ul class="list"><li>놀이치료 이론/프로그램 개발 및 적용</li><li>모래놀이치료 이론/프로그램 개발 및 적용</li><li>가족치료·부모-자녀 관계 프로그램</li><li>보육놀이치료 Service-learning 프로그램</li><li>심리치료 척도 개발 및 타당화</li><li>마음챙김 명상과 치료자의 자기돌봄 프로그램</li><li>국가재난 심리지원회복 프로그램</li><li>비대면 놀이치료</li></ul>
           <p style="margin-top:14px"><b>입학 안내</b><br><span class="todo">[모집 시기, 지원 자격 등]</span> 자세한 내용은 <a href="https://www.mju.ac.kr" target="_blank" rel="noopener">명지대학교 홈페이지</a>에서 확인해 주세요.</p>
         </div>
-        <div class="fc peach">
+        <div class="fc white">
           <h3>교과과정</h3>
           <p>교과과정은 아래 5개 영역으로 구성되며, 각 영역은 기초, 심화, 현장실습의 3단계로 운영됩니다.</p>
           <ul class="rows"><li>전생애 놀이치료</li><li>분석심리학과 모래놀이치료</li><li>마음챙김 명상과 놀이치료</li><li>부모상담 및 가족치료</li><li>발달 및 재활심리치료</li></ul>
@@ -266,10 +259,11 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
 
     <!-- 연구소·기관 -->
     <section id="institutes">
+      <p class="eyebrow">Institutes</p>
       <h2>연구소·기관</h2>
       <p class="sub">아이와 가족, 지역사회를 위해 함께 운영하는 연구소와 기관입니다.</p>
 
-      <div class="fc wide pink dark">
+      <div class="fc wide mint">
         <h3>아동가족심리치료연구소</h3>
         <p>아동·청소년과 성인의 건전한 성장과 발달, 건강한 가정을 도모하며, 통합적인 심리치료 모델을 연구·개발하는 연구소입니다. 매년 학술지를 발간하고 있습니다.</p>
         <dl class="facts"><dt>설립</dt><dd>2001년 12월 1일</dd><dt>연구소장</dt><dd>김정민, 한유진 (공동소장)</dd><dt>위치</dt><dd>명지대학교 인문캠퍼스 국제관 4127호</dd></dl>
@@ -283,7 +277,7 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
         </details>
       </div>
 
-      <div class="fc wide teal dark">
+      <div class="fc wide navy dark">
         <h3>지역사회아동문화연구소</h3>
         <p>명지대학교 대학원 아동학과 아동·가족 심리치료 전공 내 교책중점연구소로, 전 생애적 접근에 기반하여 아동과 가족의 삶의 질 향상을 목표로 합니다.</p>
         <dl class="facts"><dt>설립</dt><dd>2019년 3월</dd><dt>소장</dt><dd>한유진 (일반대학원 아동학과 교수)</dd><dt>간사</dt><dd>이혜민 (지역사회아동문화연구소 연구교수)</dd><dt>연구위원</dt><dd>정가윤, 김진욱, 김지현 (이상 일반대학원 아동학과 교수), 박윤현 (일반대학원 아동학과 조교수), 최수연 (교육대학원 유아교육전공 조교수)</dd><dt>홈페이지</dt><dd><a href="https://blog.naver.com/mju_childlab" target="_blank" rel="noopener">blog.naver.com/mju_childlab</a></dd></dl>
@@ -296,7 +290,7 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
         </details>
       </div>
 
-      <div class="fc wide ochre">
+      <div class="fc wide pink">
         <h3>은평구마음건강심터</h3>
         <p>지역주민의 정신건강 증진을 위해 은평구청, 불광롯데캐슬, 명지대학교 아동학과 지역사회아동문화연구소가 협약을 맺고 운영하는 새로운 형태의 상담센터입니다. 영아부터 노인까지 지역주민의 전생애 발달 과정을 돕는 다양한 상담 및 교육 프로그램을 개발하고 제공합니다.</p>
         <dl class="facts"><dt>위치</dt><dd>서울특별시 은평구 불광로 64 불광롯데캐슬 아파트 단지 내</dd><dt>운영시간</dt><dd>월~토 10:00~20:00 (12:00~13:00 점심시간, 일요일 휴무)</dd><dt>상담 신청</dt><dd>전화 02-351-3642<br>메일 <a href="mailto:maeum-sim@naver.com">maeum-sim@naver.com</a><br><a href="https://blog.naver.com/maeum-sim/222675573482" target="_blank" rel="noopener">블로그에서 안내 보기</a></dd></dl>
@@ -306,6 +300,7 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
 
     <!-- 연구·활동 -->
     <section id="research">
+      <p class="eyebrow">Research</p>
       <h2>연구·활동</h2>
       <h3 class="gh">연구 프로젝트 (연구책임자)</h3>
       <div class="mock"><ul class="plist">
@@ -325,21 +320,22 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
 <li><b>2022</b>(재)한국장애인개발원 「맘 스타: 빛나는 사랑」</li>
 </ul></div>
       <div class="grid2" style="margin-top:24px">
-        <div class="card cream"><h3 style="font-size:18px;margin-bottom:14px">저서</h3><ul class="list"><li>어린이집 원장 사전직무교육 (2024, 학지사)</li><li>보육놀이치료 (2024, 학지사)</li><li>마인드 커넥트 비대면 놀이치료 (2022, 학지사)</li><li>재미있고 쉬운 예술놀이치료기법 (2022, 학지사)</li><li>(아이와 교사가 즐거운) 놀이지도 (2016, 양서원)</li><li>아동문학 (2013, 양서원)</li><li>모래놀이치료: 심리치료사를 위한 지침서 (2012, 학지사)</li><li>영유아 안전, 건강교육 (2011, 창지사)</li><li>아동복지: 이론과 실천 (2011, 학지사)</li><li>부모교육 (2010, 학지사)</li><li>아동문학 (2009, 양서원)</li></ul></div>
-        <div class="card cream"><h3 style="font-size:18px;margin-bottom:14px">활동경력</h3><ul class="list"><li>한국아동학회 편집이사·자격관리이사</li><li>한국가정관리학회 이사</li><li>한국방과후아동지도학회 이사</li><li>한국놀이치료학회 이사</li><li>한국아동심리치료학회 상임이사</li><li>한국모래놀이치료학회 이사</li><li>한국인간발달학회 편집위원·자격관리위원</li><li>한국아동심리재활학회 편집위원</li><li>한국생애놀이치료학회 회장</li></ul></div>
+        <div class="card soft"><h3 style="font-size:18px;margin-bottom:14px">저서</h3><ul class="list"><li>어린이집 원장 사전직무교육 (2024, 학지사)</li><li>보육놀이치료 (2024, 학지사)</li><li>마인드 커넥트 비대면 놀이치료 (2022, 학지사)</li><li>재미있고 쉬운 예술놀이치료기법 (2022, 학지사)</li><li>(아이와 교사가 즐거운) 놀이지도 (2016, 양서원)</li><li>아동문학 (2013, 양서원)</li><li>모래놀이치료: 심리치료사를 위한 지침서 (2012, 학지사)</li><li>영유아 안전, 건강교육 (2011, 창지사)</li><li>아동복지: 이론과 실천 (2011, 학지사)</li><li>부모교육 (2010, 학지사)</li><li>아동문학 (2009, 양서원)</li></ul></div>
+        <div class="card soft"><h3 style="font-size:18px;margin-bottom:14px">활동경력</h3><ul class="list"><li>한국아동학회 편집이사·자격관리이사</li><li>한국가정관리학회 이사</li><li>한국방과후아동지도학회 이사</li><li>한국놀이치료학회 이사</li><li>한국아동심리치료학회 상임이사</li><li>한국모래놀이치료학회 이사</li><li>한국인간발달학회 편집위원·자격관리위원</li><li>한국아동심리재활학회 편집위원</li><li>한국생애놀이치료학회 회장</li></ul></div>
       </div>
       <details class="mock" style="margin-top:24px">
         <summary>논문 (19편)</summary>
         <ul class="list"><li>감정표현불능 성향 부모의 정서적 통찰을 위한 비대면 집단 포커싱 미술놀이치료 프로그램 개발 및 효과: 유아기 자녀를 둔 어머니를 중심으로 (2024, 한국예술심리치료학회)</li><li>포스트 코로나19에서 놀이치료자의 경험에 관한 질적분석 (2024, 한국놀이치료학회)</li><li>초기 청소년의 수줍음이 또래 관계에 미치는 영향에서 사회적 불안 매개효과: 대인불안, 수행불안 중심으로 (2024, 한국청소년학회)</li><li>The mixed blessing of coworker support: understanding family-work conflict, emotional exhaustion, and job satisfaction (2023, Baltic Journal of Management)</li><li>남편의 양육참여가 만2세 사회정서발달에 미치는 영향: 어머니 양육스트레스와 어머니 양육효능감의 이중매개효과 (2023, 열린부모교육학회)</li><li>어머니의 자기성찰이 유아의 의도적 통제에 미치는 영향: 부정적 정서에 대한 어머니 반응의 매개효과 (2023, 한국아동심리치료학회)</li><li>아동기 애착 트라우마 경험이 관계적 공격성에 미치는 영향에서 적대적 귀인편향의 매개효과 (2023, 한국아동심리치료학회)</li><li>아동의 심리발달 과정에서 전쟁놀이 의미에 대한 고찰: 만7세 남아의 놀이치료 단일 사례를 중심으로 (2023, 한국생애놀이치료학회)</li><li>중년 여성을 위한 마음챙김놀이를 활용한 자아정체감 재형성 집단모래놀이치료 프로그램 효과 (2023, 한국놀이치료학회)</li><li>어머니의 스마트폰 중독 경향성이 유아의 자아탄력성에 미치는 영향: 어머니의 놀이참여 매개효과 (2023, 인문사회21)</li><li>놀이치료자의 완벽주의가 치료적 동맹에 미치는 영향: 자기격려의 매개효과를 중심으로 (2023, 한국아동심리치료학회)</li><li>유아기 부모역량 강화를 위한 비대면 부모코칭프로그램 개발 및 효과 (2023, 한국코칭학회)</li><li>성인의 지각된 통제감이 적응수행에 미치는 영향: 눈치, 놀이성의 매개효과를 중심으로 (2022, 인문사회21)</li><li>아동의 문제행동유형과 성별에 따라 놀이치료과정에서 나타나는 놀잇감 유형 분석 (2022, 한국아동심리치료학회)</li><li>성인초기 미혼남녀의 유기불안이 관계중독에 미치는 영향 (2022, 한국생애놀이치료학회)</li><li>2030세대의 정당한 세상에 대한 믿음이 울분에 미치는 영향 (2022, 한국생애놀이치료학회)</li><li>아동기 대인간 외상경험과 불안정 성인애착과의 관계에서 내면화된 수치심의 매개효과 (2022, 한국놀이치료학회)</li><li>발달장애 형제를 둔 비장애 중고등학생이 지각하는 사회적 지지가 정서표현양가성에 미치는 영향: 자아탄력성의 매개 효과 (2022, 한국정서행동장애학회)</li><li>아동이 지각하는 부모의 또래 비교행위가 아동의 학업적 자기효능감에 미치는 영향: 부적응적 완벽주의의 매개 효과 (2022, 가정과삶의질학회)</li></ul>
       </details>
-      <div class="card cream" style="margin-top:24px"><h3 style="font-size:18px;margin-bottom:14px">자격·수련</h3><ul class="list two"><li>World Association for Infant Mental Health 정회원</li><li>Association for Play Therapy 정회원</li><li>International Society for Sandplay Therapy (ISST) 정회원</li><li>한국모래놀이치료학회 모래놀이치료 교육전문가 및 수퍼바이저</li><li>한국모래놀이치료학회 놀이치료 수퍼바이저</li><li>한국아동심리치료학회 놀이치료 수퍼바이저</li><li>한국생애놀이치료학회 놀이치료 교육전문가 및 수퍼바이저</li><li>한국아동학회 아동상담 지도감독 전문가</li><li>한국놀이치료학회 교육전문가 및 수퍼바이저</li><li>한국심리운동협회 심리운동 치료사</li><li>부모코칭프로그램(Active Parenting) 지도자</li><li>건강한 가족공동체 전문가</li><li>사회복지사 2급</li><li>보육교사 1급</li><li>어린이집 시설장 자격증</li></ul></div>
+      <div class="card soft" style="margin-top:24px"><h3 style="font-size:18px;margin-bottom:14px">자격·수련</h3><ul class="list two"><li>World Association for Infant Mental Health 정회원</li><li>Association for Play Therapy 정회원</li><li>International Society for Sandplay Therapy (ISST) 정회원</li><li>한국모래놀이치료학회 모래놀이치료 교육전문가 및 수퍼바이저</li><li>한국모래놀이치료학회 놀이치료 수퍼바이저</li><li>한국아동심리치료학회 놀이치료 수퍼바이저</li><li>한국생애놀이치료학회 놀이치료 교육전문가 및 수퍼바이저</li><li>한국아동학회 아동상담 지도감독 전문가</li><li>한국놀이치료학회 교육전문가 및 수퍼바이저</li><li>한국심리운동협회 심리운동 치료사</li><li>부모코칭프로그램(Active Parenting) 지도자</li><li>건강한 가족공동체 전문가</li><li>사회복지사 2급</li><li>보육교사 1급</li><li>어린이집 시설장 자격증</li></ul></div>
     </section>
 
     <!-- 연락처 -->
     <section id="contact">
       <div class="cta">
         <div>
-          <h2>연락처</h2>
+          <p class="eyebrow">Contact</p>
+      <h2>연락처</h2>
           <p>연구, 수업, 대학원 진학에 대한 문의는 이메일로 보내 주세요.</p>
           <div class="btn-row"><a class="btn btn-primary" href="mailto:yjhan@mju.ac.kr">이메일 보내기</a></div>
         </div>
@@ -356,7 +352,10 @@ footer{background:var(--surface-soft);margin-top:96px;padding:48px 0;font-size:1
 </main>
 
 <footer>
-  <div class="wrap">© 2026 한유진. 명지대학교 아동학과</div>
+  <div class="wrap">
+    <div class="mark">YOUJIN HAN</div>
+    <p class="cap">© 2026 한유진 · 명지대학교 아동학과</p>
+  </div>
 </footer>
 
 <script>
