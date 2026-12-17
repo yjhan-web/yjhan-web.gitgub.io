@@ -53,8 +53,8 @@ section{padding:96px 0 0}
 .hero{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center;padding-top:80px}
 .hero .lead{font-size:15px;line-height:1.75;max-width:34em;margin:20px 0 0}
 .en{font-size:15px;font-style:italic;margin:22px 0 0}
-.hero-card{background:var(--lilac);border-radius:24px;padding:48px;display:grid;place-items:center}
-.photo{position:relative;overflow:hidden;width:100%;max-width:340px;aspect-ratio:4/5;border-radius:8px;background:rgba(255,255,255,.55);display:grid;place-items:center;text-align:center;font-size:14px;padding:12px}
+.hero-card{background:var(--lilac);border-radius:24px;padding:14px;display:grid;place-items:center}
+.photo{position:relative;overflow:hidden;width:100%;aspect-ratio:4/5;border-radius:12px;background:rgba(255,255,255,.55);display:grid;place-items:center;text-align:center;font-size:14px;padding:12px}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 
 /* 소개 */
@@ -130,6 +130,7 @@ footer{margin-top:96px;padding:64px 0 40px;border-top:1px solid var(--hair)}
   .about,.grid2,.cta{grid-template-columns:1fr}
   .fc,.fc.wide,.cta,.hero-card{border-radius:0;margin-left:-20px;margin-right:-20px;padding:32px 20px}
   .fc.wide{margin-bottom:0}
+  .hero-card{padding:12px}
   .cta{gap:24px}
   .btn{width:auto}
   .burger{display:block}
@@ -219,12 +220,12 @@ footer{margin-top:96px;padding:64px 0 40px;border-top:1px solid var(--hair)}
       <p class="sub">명지대학교 아동학과에서 담당하는 과목입니다.</p>
       <div class="mock">
         <table style="min-width:0">
-          <thead><tr><th>과목명</th><th>개설 학기</th></tr></thead>
+          <thead><tr><th>과목명</th><th>구분</th><th>개설 학기</th></tr></thead>
           <tbody>
-            <tr><td>아동권리와복지 (아동복지론)</td><td>1학기</td></tr>
-            <tr><td>아동생활지도</td><td>1학기</td></tr>
-            <tr><td>놀이지도</td><td>2학기</td></tr>
-            <tr><td>부모교육론</td><td>2학기</td></tr>
+            <tr><td>아동권리와복지 (아동복지론)</td><td>전공</td><td>1학기</td></tr>
+            <tr><td>아동생활지도</td><td>전공</td><td>1학기</td></tr>
+            <tr><td>놀이지도</td><td>전공</td><td>2학기</td></tr>
+            <tr><td>부모교육론</td><td>전공</td><td>2학기</td></tr>
           </tbody>
         </table>
       </div>
@@ -302,30 +303,18 @@ footer{margin-top:96px;padding:64px 0 40px;border-top:1px solid var(--hair)}
     <section id="research">
       <p class="eyebrow">Research</p>
       <h2>연구·활동</h2>
+      <p class="sub">저서·역서 24권 · 학술지 논문 168편(SSCI급 3편, SCOPUS 1편) · 연구수탁 29건 · 학술대회 발표 13건<br>수상: 명지대학교 학술상 (2007, 2009)</p>
       <h3 class="gh">연구 프로젝트 (연구책임자)</h3>
-      <div class="mock"><ul class="plist">
-<li><b>2026</b>경상북도교육청 「학교 내 고립·은둔 위험학생의 조기발견 및 회복지원체계 구축 방안 연구」</li>
-<li><b>2025</b>은평구청 「마음건강심터 심리상담 용역」</li>
-<li><b>2025</b>문화체육관광부 「마음치유, 봄처럼」</li>
-<li><b>2025</b>(재)한국장애인개발원 「발달장애인 부모교육지원사업(영유아기)」</li>
-<li><b>2025</b>서울시유아교육진흥원 「2025년 유아 정서·심리지원 프로그램 개발」</li>
-<li><b>2024</b>(재)한국장애인개발원 「맘 스타 칼리지」</li>
-<li><b>2024</b>한국문화예술교육진흥원 「마음, 깨우다」</li>
-<li><b>2023</b>은평구청 「마음건강심터 심리상담 용역」</li>
-<li><b>2023</b>(재)한국장애인개발원 「맘 스타 칼리지」</li>
-<li><b>2023</b>문화체육관광부 「온 뜰에 꽃 피움」</li>
-<li><b>2023</b>문화체육관광부 「연두 빛 봄을 꿈꾸다」</li>
-<li><b>2023</b>여성가족부 「해피 더 어부바」</li>
-<li><b>2022</b>은평구청 「마음건강심터 심리상담 용역」</li>
-<li><b>2022</b>(재)한국장애인개발원 「맘 스타: 빛나는 사랑」</li>
-</ul></div>
+      <div class="mock"><ul class="plist"><li><b>2026</b>한국문화예술교육진흥원 「치유, 예술로 함께 잇다」</li><li><b>2026</b>(재)한국교육환경보호원 「학부모 사회정서 교육 자료 개발」</li><li><b>2026</b>갈현초등학교 「2026학년도 방과후학교 지역 특색사업」</li><li><b>2025</b>한국문화예술교육진흥원 「치유, 예술로 함께 잇다」</li><li><b>2025</b>서울시유아교육진흥원 「2025 유아 정서 심리 지원 프로그램 개발 연구 용역」</li><li><b>2025</b>은평구청 「2025 마음건강심터 심리상담 용역」</li><li><b>2025</b>(재)한국장애인개발원 「함께 성장하는 부모되기 「함성 프로젝트」」</li><li><b>2025</b>(재)한국장애인개발원 「2025 봄을 위한 성(性)장통」</li><li><b>2024</b>한국문화예술교육진흥원 「마음, 깨우다」</li><li><b>2024</b>(재)한국장애인개발원 「2024 맘 스타 칼리지」</li><li><b>2023</b>여성가족부 「해피 더 어부바」</li><li><b>2023</b>한국문화예술교육진흥원 「온 뜰에 꽃 피움」</li><li><b>2023</b>한국문화예술교육진흥원 「연두 빛 봄을 꿈꾸다」</li><li><b>2023</b>은평구청 「2023 마음건강심터 심리상담 용역」</li><li><b>2023</b>(재)한국장애인개발원 「맘 스타 칼리지」</li><li><b>2022</b>은평구청 「2022 마음건강심터 심리상담 용역」</li><li><b>2022</b>(재)한국장애인개발원 「맘 스타: 빛나는 사랑」</li><li><b>2021</b>여성가족부 「건강한 가족을 위한 가족지원사업 「가족 꽃이 피었습니다」」</li><li><b>2021</b>(재)한국장애인개발원 「봄을 위한 성(性)장통」</li><li><b>2020</b>한국문화예술교육진흥원 「청진기(학교밖 청소년의 진짜 마음이야기)」</li><li><b>2020</b>한국문화예술교육진흥원 「마음치유 다시, 봄」</li><li><b>2020</b>(재)한국장애인개발원 「꿈, 잇다」</li></ul></div>
       <div class="grid2" style="margin-top:24px">
-        <div class="card soft"><h3 style="font-size:18px;margin-bottom:14px">저서</h3><ul class="list"><li>어린이집 원장 사전직무교육 (2024, 학지사)</li><li>보육놀이치료 (2024, 학지사)</li><li>마인드 커넥트 비대면 놀이치료 (2022, 학지사)</li><li>재미있고 쉬운 예술놀이치료기법 (2022, 학지사)</li><li>(아이와 교사가 즐거운) 놀이지도 (2016, 양서원)</li><li>아동문학 (2013, 양서원)</li><li>모래놀이치료: 심리치료사를 위한 지침서 (2012, 학지사)</li><li>영유아 안전, 건강교육 (2011, 창지사)</li><li>아동복지: 이론과 실천 (2011, 학지사)</li><li>부모교육 (2010, 학지사)</li><li>아동문학 (2009, 양서원)</li></ul></div>
+        <div class="card soft"><h3 style="font-size:18px;margin-bottom:14px">저서</h3><ul class="list"><li>어린이집 원장 사전직무교육 (2024, 공동체)</li><li>보육놀이치료 (2024, 학지사)</li><li>재미있고 쉬운 예술놀이치료기법 (2022, 학지사)</li><li>마인드 커넥트 비대면 놀이치료 (2022, 학지사)</li><li>전생애 놀이치료 (2021, 학지사)</li><li>어린이집 원장 일반직무교육(기본과정) (2021, 공동체)</li><li>어린이집 원장 사전직무교육 (2021, 공동체)</li><li>놀이혁명과 창의성 (2021, 학지사)</li><li>아동상담 (2016, 학지사)</li><li>(아이와 교사가 즐거운) 놀이지도 (2016, 양서원)</li><li>모래놀이치료: 심리치료사를 위한 지침서 (2012, 학지사, 역서)</li><li>아동안전관리 (2012, 창지사)</li><li>영유아 안전·건강교육 (2011, 창지사)</li><li>부모교육 (2010, 학지사)</li><li>아동문학 (2009, 양서원)</li><li>영유아건강교육 (2008, 학지사)</li><li>아동관찰 및 행동연구 (2008, 학지사)</li><li>영유아 교수방법 (2007, 학지사)</li><li>부모 교육 워크북 (2006, 명지대학교 출판부)</li><li>보육과정 (2006, 학지사)</li><li>보육학개론 (2005, 학지사)</li><li>프로젝트 중심 방과후 아동 보육활동 (2005, 명지대학교 출판부)</li><li>아동문학을 활용한 독서치료의 실제 (2005, 명지대학교 출판부)</li><li>아동발달 (2005, 창지사)</li></ul></div>
         <div class="card soft"><h3 style="font-size:18px;margin-bottom:14px">활동경력</h3><ul class="list"><li>한국아동학회 편집이사·자격관리이사</li><li>한국가정관리학회 이사</li><li>한국방과후아동지도학회 이사</li><li>한국놀이치료학회 이사</li><li>한국아동심리치료학회 상임이사</li><li>한국모래놀이치료학회 이사</li><li>한국인간발달학회 편집위원·자격관리위원</li><li>한국아동심리재활학회 편집위원</li><li>한국생애놀이치료학회 회장</li></ul></div>
       </div>
       <details class="mock" style="margin-top:24px">
-        <summary>논문 (19편)</summary>
-        <ul class="list"><li>감정표현불능 성향 부모의 정서적 통찰을 위한 비대면 집단 포커싱 미술놀이치료 프로그램 개발 및 효과: 유아기 자녀를 둔 어머니를 중심으로 (2024, 한국예술심리치료학회)</li><li>포스트 코로나19에서 놀이치료자의 경험에 관한 질적분석 (2024, 한국놀이치료학회)</li><li>초기 청소년의 수줍음이 또래 관계에 미치는 영향에서 사회적 불안 매개효과: 대인불안, 수행불안 중심으로 (2024, 한국청소년학회)</li><li>The mixed blessing of coworker support: understanding family-work conflict, emotional exhaustion, and job satisfaction (2023, Baltic Journal of Management)</li><li>남편의 양육참여가 만2세 사회정서발달에 미치는 영향: 어머니 양육스트레스와 어머니 양육효능감의 이중매개효과 (2023, 열린부모교육학회)</li><li>어머니의 자기성찰이 유아의 의도적 통제에 미치는 영향: 부정적 정서에 대한 어머니 반응의 매개효과 (2023, 한국아동심리치료학회)</li><li>아동기 애착 트라우마 경험이 관계적 공격성에 미치는 영향에서 적대적 귀인편향의 매개효과 (2023, 한국아동심리치료학회)</li><li>아동의 심리발달 과정에서 전쟁놀이 의미에 대한 고찰: 만7세 남아의 놀이치료 단일 사례를 중심으로 (2023, 한국생애놀이치료학회)</li><li>중년 여성을 위한 마음챙김놀이를 활용한 자아정체감 재형성 집단모래놀이치료 프로그램 효과 (2023, 한국놀이치료학회)</li><li>어머니의 스마트폰 중독 경향성이 유아의 자아탄력성에 미치는 영향: 어머니의 놀이참여 매개효과 (2023, 인문사회21)</li><li>놀이치료자의 완벽주의가 치료적 동맹에 미치는 영향: 자기격려의 매개효과를 중심으로 (2023, 한국아동심리치료학회)</li><li>유아기 부모역량 강화를 위한 비대면 부모코칭프로그램 개발 및 효과 (2023, 한국코칭학회)</li><li>성인의 지각된 통제감이 적응수행에 미치는 영향: 눈치, 놀이성의 매개효과를 중심으로 (2022, 인문사회21)</li><li>아동의 문제행동유형과 성별에 따라 놀이치료과정에서 나타나는 놀잇감 유형 분석 (2022, 한국아동심리치료학회)</li><li>성인초기 미혼남녀의 유기불안이 관계중독에 미치는 영향 (2022, 한국생애놀이치료학회)</li><li>2030세대의 정당한 세상에 대한 믿음이 울분에 미치는 영향 (2022, 한국생애놀이치료학회)</li><li>아동기 대인간 외상경험과 불안정 성인애착과의 관계에서 내면화된 수치심의 매개효과 (2022, 한국놀이치료학회)</li><li>발달장애 형제를 둔 비장애 중고등학생이 지각하는 사회적 지지가 정서표현양가성에 미치는 영향: 자아탄력성의 매개 효과 (2022, 한국정서행동장애학회)</li><li>아동이 지각하는 부모의 또래 비교행위가 아동의 학업적 자기효능감에 미치는 영향: 부적응적 완벽주의의 매개 효과 (2022, 가정과삶의질학회)</li></ul>
+        <summary>논문 (총 168편 중 대표 논문)</summary>
+        <h3 style="font-size:16px;margin:18px 0 8px">국제학술지·학술대회</h3><ul class="list"><li>Counselor-AI collaborative transcription and editing system for child counseling analysis (2025, IUI ’25)</li><li>The mixed blessing of coworker support: understanding family-work conflict, emotional exhaustion, and job satisfaction (2023, Baltic Journal of Management, SSCI)</li><li>Does a play therapy supervision training program based on developmental supervision model improve the competence of novice supervisors and supervisees? (2018, The Asian International Journal of Life Sciences, SCOPUS)</li><li>Effects of a sandplay therapy program at a childcare center on children with externalizing behavioral problems (2017, The Arts in Psychotherapy, SSCI)</li><li>Korean institutionalized adolescent’s attributions of success and failure in interpersonal relations and perceived loneliness (2006, Children and Youth Services Review, SSCI)</li></ul>
+        <h3 style="font-size:16px;margin:18px 0 8px">2025~2026</h3><ul class="list"><li>ACE를 경험한 아동양육시설 아동에 대한 놀이치료 사례연구: 놀이주제 및 치료진보 분석을 중심으로 (2026, 한국생애놀이치료학회지)</li><li>심리치료자 정신화 능력의 다차원적 특성 및 요인에 관한 통합적 문헌고찰 (2026, 한국놀이치료학회지)</li><li>대학생의 내현적 자기애 성향이 진로결정 자기효능감에 미치는 영향: 무조건적 자기수용과 경험회피의 순차적 이중매개효과 (2026, 한국청소년학회지)</li><li>주양육자의 정서적 상호작용이 영유아의 친사회적 행동에 미치는 영향: 영유아의 자기조절 매개효과와 주양육자의 비지지적 정서반응의 조절된 매개효과 (2026, 인간발달연구)</li><li>유아기 자녀를 둔 어머니의 SNS 상향비교가 부모소진에 미치는 영향: 양육불안과 자기자비의 조절된 매개효과 (2026, 아동부모학회지)</li><li>초등 전환기 자녀 지원을 위한 부모 역할 척도 개발 및 타당화 (2026, 한국생애놀이치료학회지)</li><li>중학생의 게임선용행동 증진을 위한 집단 게임놀이치료 프로그램 개발 및 예비적 적용 (2026, 한국생애놀이치료학회지)</li><li>놀이치료사의 교육분석 경험에 대한 인식 및 실태연구 (2026, 가정과삶의질연구)</li><li>놀이를 활용한 집단미술치료가 학교부적응 초등학교 고학년의 자아상과 사회적 기술 증진에 미치는 효과 (2026, 임상미술심리연구)</li><li>영유아기 자녀를 둔 모의 다차원적 완벽주의와 양육 스트레스의 관계에서 정서인식명확성과 정서표현양가성의 순차적 이중매개효과 (2026, 열린부모교육연구)</li><li>재한 중국유학생 문화적응스트레스와 심리적 안녕감의 관계에서 대학생활적응의 매개효과 (2026, 다문화교육연구)</li><li>대학생의 사회적지지와 대인관계 유능성의 관계에서 외로움의 매개효과: SNS와 오프라인 사회적지지를 중심으로 (2026, 청소년학연구)</li><li>주양육자의 성장기 감정불인정 경험과 주양육자-유아 상호작용의 질 간 관계: 주양육자의 정신화 능력에 의해 조절된 유아 애착 안정성의 매개 효과 (2026, 한국아동심리치료학회지)</li><li>좌절된 오이디푸스 콤플렉스로 분노하는 만 9세 남아의 아동중심놀이치료와 모래놀이치료의 통합 사례연구 (2025, 한국생애놀이치료학회지)</li><li>초등 전환기 부적응 자녀를 둔 어머니의 지원 탐색: 포커스 그룹 인터뷰 중심으로 (2025, 한국생활과학회지)</li><li>어머니의 양육태도가 발달지연 및 장애위험군 아동의 실행기능에 미치는 영향: 자율성의 매개효과 (2025, 놀이치료연구)</li><li>텍스트마이닝을 활용한 놀이치료자 관련 연구 동향 (2025, 한국놀이치료학회지)</li><li>반려동물 상실 후 은둔생활을 하는 30대 여성의 모래놀이치료 사례연구: 심리적 구조와 회피적 성향을 중심으로 (2025, 모래놀이상담연구)</li><li>유방절제술을 경험한 여성의 여성성 회복에 대한 모래놀이치료 단일 사례연구: 근거이론을 중심으로 (2025, 한국생애놀이치료학회지)</li><li>청소년 모래놀이치료에서의 울타리 상징: 분석심리학적 문헌고찰 및 사례 분석을 중심으로 (2025, 한국청소년연구)</li><li>놀이치료자 마음챙김이 직무만족에 미치는 영향에서 자기효능감의 매개효과 (2025, 놀이치료연구)</li><li>대학생이 지각하는 부모-자녀 간 역기능적 의사소통과 관계적 공격성의 관계: 자기비난의 매개효과 연구 (2025, 가정과삶의질연구)</li><li>경증치매 노인 놀이치료 프로그램 개발을 위한 요구도 분석 연구 (2025, 성인계속교육연구)</li><li>대학생이 지각하는 부모-자녀 유대가 주관적 안녕감에 미치는 영향: 심리적 독립의 매개효과 (2025, 청소년학연구)</li><li>어린이집에서의 놀이치료가 부모-자녀 애착, 가족의사소통, 부모-교사 협력에 미치는 영향 (2025, 한국유아교육보육복지연구)</li><li>조모-손자녀 관계증진을 위한 가족모래놀이치료 프로그램 개발 및 효과: 손자녀와의 관계에 어려움을 겪는 주양육자 조모를 대상으로 (2025, 한국생애놀이치료학회지)</li><li>유아기 부모애착반응 척도 개발: 정신화 이론을 기반으로 (2025, 아동학회지)</li><li>CPRT에 기반한 자폐스펙트럼장애 유아와 부모의 관계증진 프로그램 개발 및 효과 (2025, 아동학회지)</li><li>자연물을 활용한 집단미술놀이치료 프로그램이 지역아동센터 야간돌봄 아동의 자기조절 및 자아탄력성 증진에 미치는 효과 (2025, 한국생애놀이치료학회지)</li><li>초등 저학년 자녀를 둔 어머니의 체면 민감성이 통제적 양육 태도에 미치는 영향: 부적응적 완벽주의의 매개효과를 중심으로 (2025, 열린부모교육연구)</li></ul>
+        <h3 style="font-size:16px;margin:18px 0 8px">2022~2024</h3><ul class="list"><li>감정표현불능 성향 부모의 정서적 통찰을 위한 비대면 집단 포커싱 미술놀이치료 프로그램 개발 및 효과: 유아기 자녀를 둔 어머니를 중심으로 (2024, 한국예술심리치료학회)</li><li>포스트 코로나19에서 놀이치료자의 경험에 관한 질적분석 (2024, 한국놀이치료학회)</li><li>초기 청소년의 수줍음이 또래 관계에 미치는 영향에서 사회적 불안 매개효과: 대인불안, 수행불안 중심으로 (2024, 한국청소년학회)</li><li>The mixed blessing of coworker support: understanding family-work conflict, emotional exhaustion, and job satisfaction (2023, Baltic Journal of Management)</li><li>남편의 양육참여가 만2세 사회정서발달에 미치는 영향: 어머니 양육스트레스와 어머니 양육효능감의 이중매개효과 (2023, 열린부모교육학회)</li><li>어머니의 자기성찰이 유아의 의도적 통제에 미치는 영향: 부정적 정서에 대한 어머니 반응의 매개효과 (2023, 한국아동심리치료학회)</li><li>아동기 애착 트라우마 경험이 관계적 공격성에 미치는 영향에서 적대적 귀인편향의 매개효과 (2023, 한국아동심리치료학회)</li><li>아동의 심리발달 과정에서 전쟁놀이 의미에 대한 고찰: 만7세 남아의 놀이치료 단일 사례를 중심으로 (2023, 한국생애놀이치료학회)</li><li>중년 여성을 위한 마음챙김놀이를 활용한 자아정체감 재형성 집단모래놀이치료 프로그램 효과 (2023, 한국놀이치료학회)</li><li>어머니의 스마트폰 중독 경향성이 유아의 자아탄력성에 미치는 영향: 어머니의 놀이참여 매개효과 (2023, 인문사회21)</li><li>놀이치료자의 완벽주의가 치료적 동맹에 미치는 영향: 자기격려의 매개효과를 중심으로 (2023, 한국아동심리치료학회)</li><li>유아기 부모역량 강화를 위한 비대면 부모코칭프로그램 개발 및 효과 (2023, 한국코칭학회)</li><li>성인의 지각된 통제감이 적응수행에 미치는 영향: 눈치, 놀이성의 매개효과를 중심으로 (2022, 인문사회21)</li><li>아동의 문제행동유형과 성별에 따라 놀이치료과정에서 나타나는 놀잇감 유형 분석 (2022, 한국아동심리치료학회)</li><li>성인초기 미혼남녀의 유기불안이 관계중독에 미치는 영향 (2022, 한국생애놀이치료학회)</li><li>2030세대의 정당한 세상에 대한 믿음이 울분에 미치는 영향 (2022, 한국생애놀이치료학회)</li><li>아동기 대인간 외상경험과 불안정 성인애착과의 관계에서 내면화된 수치심의 매개효과 (2022, 한국놀이치료학회)</li><li>발달장애 형제를 둔 비장애 중고등학생이 지각하는 사회적 지지가 정서표현양가성에 미치는 영향: 자아탄력성의 매개 효과 (2022, 한국정서행동장애학회)</li><li>아동이 지각하는 부모의 또래 비교행위가 아동의 학업적 자기효능감에 미치는 영향: 부적응적 완벽주의의 매개 효과 (2022, 가정과삶의질학회)</li></ul>
       </details>
       <div class="card soft" style="margin-top:24px"><h3 style="font-size:18px;margin-bottom:14px">자격·수련</h3><ul class="list two"><li>World Association for Infant Mental Health 정회원</li><li>Association for Play Therapy 정회원</li><li>International Society for Sandplay Therapy (ISST) 정회원</li><li>한국모래놀이치료학회 모래놀이치료 교육전문가 및 수퍼바이저</li><li>한국모래놀이치료학회 놀이치료 수퍼바이저</li><li>한국아동심리치료학회 놀이치료 수퍼바이저</li><li>한국생애놀이치료학회 놀이치료 교육전문가 및 수퍼바이저</li><li>한국아동학회 아동상담 지도감독 전문가</li><li>한국놀이치료학회 교육전문가 및 수퍼바이저</li><li>한국심리운동협회 심리운동 치료사</li><li>부모코칭프로그램(Active Parenting) 지도자</li><li>건강한 가족공동체 전문가</li><li>사회복지사 2급</li><li>보육교사 1급</li><li>어린이집 시설장 자격증</li></ul></div>
     </section>
